@@ -3,10 +3,10 @@
   "source_url": "https://marketfiyati.org.tr",
   "notice": "Fiyatlar T.C. Ticaret Bakanlığı marketfiyati.org.tr'nin mağaza (şube) verisidir; online mağaza fiyatlarından ve diğer şubelerden farklı olabilir.",
   "price_basis": "regular_price",
-  "last_updated": "2026-12-07T11:18:39+03:00",
-  "price_index_time": "07.12.2026 09:43",
-  "total_products": 77,
-  "total_scraped": 185,
+  "last_updated": "2026-12-08T21:32:26+03:00",
+  "price_index_time": "08.12.2026 10:58",
+  "total_products": 93,
+  "total_scraped": 234,
   "total_requests": 22,
   "markets": [
     "Migros",
@@ -17,8 +17,94 @@
     "Hakmar",
     "Tarım Kredi"
   ],
-  "data_hash": "2a2898264f1991dd5c4b69844d3dfd63c8b9ce8085ab25f4d0fd7f9f63a9f67b",
+  "data_hash": "f99ba3a7d619404ee3e8ced8ff5cadebc1eee575a615c8dcca1f27dfe27b9ff5",
   "products": [
+    {
+      "id": "0XQQ",
+      "name": "Kristal Riviera Zeytinyağı 2 Lt",
+      "category": "Temel Gıda",
+      "size": "2 LT",
+      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30074227.png",
+      "prices": [
+        {
+          "market": "BİM",
+          "price": 449.0,
+          "regular_price": 449.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Kristal",
+          "full_name": "Kristal Riviera Zeytinyağı 2 Lt",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "224,50 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 469.95,
+          "regular_price": 759.95,
+          "discount": true,
+          "discount_ratio": 0.3816,
+          "brand": "Kristal",
+          "full_name": "Kristal Riviera Zeytinyağı 2 Lt",
+          "store": "Mjet Üsküdar Paşakapısı",
+          "unit_price": "234,98 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "BİM",
+      "cheapest_price": 449.0,
+      "cheapest_brand": "Kristal",
+      "max_savings": 310.95,
+      "savings_percent": 40.9,
+      "has_discount": true,
+      "best_deal_market": "BİM",
+      "best_deal_price": 449.0
+    },
+    {
+      "id": "01WG",
+      "name": "Solo Ultra Tuvalet Kağıdı 40 Adet",
+      "category": "Temizlik Ürünleri",
+      "size": "",
+      "image": "https://cdn.marketfiyati.org.tr/bim/1714976.jpg",
+      "prices": [
+        {
+          "market": "BİM",
+          "price": 293.0,
+          "regular_price": 293.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Solo",
+          "full_name": "Solo Ultra Tuvalet Kağıdı 40 Adet",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "7,32 ₺/Adet",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 589.95,
+          "regular_price": 589.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Solo",
+          "full_name": "Solo Ultra Tuvalet Kağıdı 40 Adet",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "14,75 ₺/Adet",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "BİM",
+      "cheapest_price": 293.0,
+      "cheapest_brand": "Solo",
+      "max_savings": 296.95,
+      "savings_percent": 50.3,
+      "has_discount": false,
+      "best_deal_market": "BİM",
+      "best_deal_price": 293.0
+    },
     {
       "id": "0YR4",
       "name": "Yudum Egemden Riviera Zeytinyağı 1 Lt",
@@ -36,8 +122,8 @@
           "full_name": "Yudum Egemden Riviera Zeytinyağı 1 Lt",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "209,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
@@ -49,8 +135,8 @@
           "full_name": "Yudum Egemden Riviera Zeytinyağı 1 Lt",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "269,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -62,8 +148,8 @@
           "full_name": "Yudum Egemden Riviera Zeytinyağı 1 Lt",
           "store": "Istanbul Kadıköy Hasırcıbaşı",
           "unit_price": "300,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -76,47 +162,129 @@
       "best_deal_price": 209.0
     },
     {
-      "id": "0MRB",
-      "name": "Elidor Güçlü Parlaklık Şampuan 650 Ml",
-      "category": "Kişisel Bakım",
-      "size": "650 ML",
-      "image": "https://cdn.marketfiyati.org.tr/tarim_kredi/108817.jpg",
+      "id": "040H",
+      "name": "Familia Plus Natural Tuvalet Kağıdı 32 Adet",
+      "category": "Temizlik Ürünleri",
+      "size": "",
+      "image": "https://cdn.marketfiyati.org.tr/a101/23001640.jpg",
       "prices": [
         {
-          "market": "Tarım Kredi",
-          "price": 199.9,
-          "regular_price": 199.9,
+          "market": "A101",
+          "price": 290.0,
+          "regular_price": 290.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Elidor",
-          "full_name": "Elidor Güçlü Parlaklık Şampuan 650 Ml",
-          "store": "Istanbul Kadıköy Market",
-          "unit_price": "307,54 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Familia",
+          "full_name": "Familia Plus Natural Tuvalet Kağıdı 32 Adet",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "9,06 ₺/Adet",
+          "source_time": "08.12.2026 10:52",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
-          "market": "A101",
-          "price": 329.0,
-          "regular_price": 329.0,
+          "market": "ŞOK",
+          "price": 290.0,
+          "regular_price": 290.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Elidor",
-          "full_name": "Elidor Güçlü Parlaklık Şampuan 650 Ml",
-          "store": "Çiçekçi Üsküdar Istanbul",
-          "unit_price": "506,15 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Familia",
+          "full_name": "Familia Plus Natural Tuvalet Kağıdı 32 Adet",
+          "store": "Şok Minitamer Yeni",
+          "unit_price": "9,06 ₺/Adet",
+          "source_time": "08.12.2026 10:52",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 489.95,
+          "regular_price": 489.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Familia",
+          "full_name": "Familia Plus Natural Tuvalet Kağıdı 32 Adet",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "15,31 ₺/Adet",
+          "source_time": "08.12.2026 10:52",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "Tarım Kredi",
-      "cheapest_price": 199.9,
-      "cheapest_brand": "Elidor",
-      "max_savings": 129.1,
-      "savings_percent": 39.2,
+      "cheapest_market": "A101",
+      "cheapest_price": 290.0,
+      "cheapest_brand": "Familia",
+      "max_savings": 199.95,
+      "savings_percent": 40.8,
       "has_discount": false,
-      "best_deal_market": "Tarım Kredi",
-      "best_deal_price": 199.9
+      "best_deal_market": "A101",
+      "best_deal_price": 290.0
+    },
+    {
+      "id": "0PS7",
+      "name": "Tat Basmati Pirinç 1 Kg",
+      "category": "Temel Gıda",
+      "size": "1 KG",
+      "image": "https://cdn.marketfiyati.org.tr/a101images/14002177.png",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 109.5,
+          "regular_price": 109.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Basmati Pirinç 1 Kg",
+          "store": "Kostak Ümraniye",
+          "unit_price": "109,50 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Tarım Kredi",
+          "price": 169.9,
+          "regular_price": 169.9,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Basmati Pirinç 1 Kg",
+          "store": "Istanbul Kadıköy Market",
+          "unit_price": "169,90 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 204.95,
+          "regular_price": 204.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Basmati Pirinç 1 Kg",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "204,95 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 242.95,
+          "regular_price": 242.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Basmati Pirinç 1 Kg",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "242,95 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 109.5,
+      "cheapest_brand": "Tat",
+      "max_savings": 133.45,
+      "savings_percent": 54.9,
+      "has_discount": false,
+      "best_deal_market": "A101",
+      "best_deal_price": 109.5
     },
     {
       "id": "1ZHR",
@@ -135,8 +303,8 @@
           "full_name": "Tat Domates Salçası 1.5 Kg",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "92,67 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -148,8 +316,21 @@
           "full_name": "Tat Domates Salçası 1.5 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "105,97 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "A101",
+          "price": 159.5,
+          "regular_price": 159.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Domates Salçası 1.5 Kg",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "106,33 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -161,8 +342,8 @@
           "full_name": "Tat Domates Salçası 1.5 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "105,30 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -191,8 +372,8 @@
           "full_name": "Hasata Basmati Pirinç 1 Kg",
           "store": "Adem Yavuz Ümraniye Istanbul",
           "unit_price": "132,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -204,8 +385,8 @@
           "full_name": "Hasata Basmati Pirinç 1 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "239,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -217,8 +398,8 @@
           "full_name": "Hasata Basmati Pirinç 1 Kg",
           "store": "Istanbul Moda Caddesı Mını",
           "unit_price": "239,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -231,60 +412,60 @@
       "best_deal_price": 132.5
     },
     {
-      "id": "1UKI",
-      "name": "Lipton Yellow Label Çay 1 Kg",
-      "category": "İçecek",
-      "size": "1 KG",
-      "image": "https://cdn.marketfiyati.org.tr/a101images/13000751.png",
+      "id": "0SGA",
+      "name": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
+      "category": "Temizlik Ürünleri",
+      "size": "3.88 LT",
+      "image": "https://cdn.marketfiyati.org.tr/migrosimages/30619776.png",
       "prices": [
         {
-          "market": "ŞOK",
-          "price": 349.0,
-          "regular_price": 349.0,
+          "market": "BİM",
+          "price": 169.0,
+          "regular_price": 169.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Lipton",
-          "full_name": "Lipton Yellow Label Çay 1 Kg",
-          "store": "Şok Minitamer Yeni",
-          "unit_price": "349,00 ₺/Kg",
-          "source_time": "07.12.2026 09:38",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Peros",
+          "full_name": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "42,25 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
-          "market": "A101",
-          "price": 439.5,
-          "regular_price": 439.5,
+          "market": "Hakmar",
+          "price": 169.0,
+          "regular_price": 169.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Lipton",
-          "full_name": "Lipton Yellow Label Çay 1 Kg",
-          "store": "Çiçekçi Üsküdar Istanbul",
-          "unit_price": "439,50 ₺/Kg",
-          "source_time": "07.12.2026 09:38",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Peros",
+          "full_name": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
+          "store": "Ahmediye Üsküdar",
+          "unit_price": "42,25 ₺/Kg",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
-          "price": 389.95,
-          "regular_price": 449.95,
-          "discount": true,
-          "discount_ratio": 0.1333,
-          "brand": "Lipton",
-          "full_name": "Lipton Yellow Label Çay 1 Kg",
+          "price": 264.95,
+          "regular_price": 264.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Peros",
+          "full_name": "Peros Limon Sıvı Bulaşık Deterjanı 3.88 Lt",
           "store": "Çiçekçi M Migros",
-          "unit_price": "389,95 ₺/Kg",
-          "source_time": "07.12.2026 09:38",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "68,29 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "ŞOK",
-      "cheapest_price": 349.0,
-      "cheapest_brand": "Lipton",
-      "max_savings": 100.95,
-      "savings_percent": 22.4,
-      "has_discount": true,
-      "best_deal_market": "ŞOK",
-      "best_deal_price": 349.0
+      "cheapest_market": "BİM",
+      "cheapest_price": 169.0,
+      "cheapest_brand": "Peros",
+      "max_savings": 95.95,
+      "savings_percent": 36.2,
+      "has_discount": false,
+      "best_deal_market": "BİM",
+      "best_deal_price": 169.0
     },
     {
       "id": "20PN",
@@ -303,8 +484,8 @@
           "full_name": "Tukaş Domates Salçası 1.65 Kg",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "70,91 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -316,8 +497,8 @@
           "full_name": "Tukaş Domates Salçası 1.65 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "136,94 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -328,6 +509,174 @@
       "has_discount": true,
       "best_deal_market": "BİM",
       "best_deal_price": 117.0
+    },
+    {
+      "id": "07MI",
+      "name": "Bingo Limonlu Elde Bulaşık Deterjanı 1.5 Lt",
+      "category": "Temizlik Ürünleri",
+      "size": "1.5 LT",
+      "image": "",
+      "prices": [
+        {
+          "market": "Tarım Kredi",
+          "price": 145.0,
+          "regular_price": 145.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Bingo",
+          "full_name": "Bingo Limonlu Elde Bulaşık Deterjanı 1.5 Lt",
+          "store": "Istanbul Kadıköy Market",
+          "unit_price": "96,67 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 180.0,
+          "regular_price": 234.95,
+          "discount": true,
+          "discount_ratio": 0.2339,
+          "brand": "Bingo",
+          "full_name": "Bingo Limonlu Elde Bulaşık Deterjanı 1.5 Lt",
+          "store": "Istanbul Zıverbey Mını",
+          "unit_price": "120,00 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 234.95,
+          "regular_price": 234.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Bingo",
+          "full_name": "Bingo Limonlu Elde Bulaşık Deterjanı 1.5 Lt",
+          "store": "Mjet Üsküdar Paşakapısı",
+          "unit_price": "156,63 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "Tarım Kredi",
+      "cheapest_price": 145.0,
+      "cheapest_brand": "Bingo",
+      "max_savings": 89.95,
+      "savings_percent": 38.3,
+      "has_discount": true,
+      "best_deal_market": "Tarım Kredi",
+      "best_deal_price": 145.0
+    },
+    {
+      "id": "1N10",
+      "name": "Tursil Leylak Bahçesi Sıvı Çamaşır Deterjanı 2.145 Lt",
+      "category": "Temizlik Ürünleri",
+      "size": "2.145 LT",
+      "image": "https://cdn.marketfiyati.org.tr/bimimages/1201582.png",
+      "prices": [
+        {
+          "market": "BİM",
+          "price": 199.0,
+          "regular_price": 199.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tursil",
+          "full_name": "Tursil Leylak Bahçesi Sıvı Çamaşır Deterjanı 2.145 Lt",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "92,77 ₺/Lt",
+          "source_time": "08.12.2026 10:53",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 280.95,
+          "regular_price": 280.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tursil",
+          "full_name": "Tursil Leylak Bahçesi Sıvı Çamaşır Deterjanı 2.145 Lt",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "130,98 ₺/Lt",
+          "source_time": "08.12.2026 10:53",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "BİM",
+      "cheapest_price": 199.0,
+      "cheapest_brand": "Tursil",
+      "max_savings": 81.95,
+      "savings_percent": 29.2,
+      "has_discount": false,
+      "best_deal_market": "BİM",
+      "best_deal_price": 199.0
+    },
+    {
+      "id": "1KX8",
+      "name": "Doğuş Rize Çay 1 Kg",
+      "category": "İçecek",
+      "size": "1 KG",
+      "image": "https://cdn.marketfiyati.org.tr/carrefour/30099949.jpg",
+      "prices": [
+        {
+          "market": "BİM",
+          "price": 320.0,
+          "regular_price": 320.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Doğuş",
+          "full_name": "Doğuş Rize Çay 1 Kg",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "320,00 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "A101",
+          "price": 325.0,
+          "regular_price": 325.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Doğuş",
+          "full_name": "Doğuş Rize Çay 1 Kg",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "325,00 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 389.95,
+          "regular_price": 389.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Doğuş",
+          "full_name": "Doğuş Rize Çay 1 Kg",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "389,95 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 399.95,
+          "regular_price": 399.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Doğuş",
+          "full_name": "Doğuş Rize Çay 1 Kg",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "399,95 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "BİM",
+      "cheapest_price": 320.0,
+      "cheapest_brand": "Doğuş",
+      "max_savings": 79.95,
+      "savings_percent": 20.0,
+      "has_discount": false,
+      "best_deal_market": "BİM",
+      "best_deal_price": 320.0
     },
     {
       "id": "10QF",
@@ -346,8 +695,8 @@
           "full_name": "Orkide Ayçiçek Yağı 2 Lt",
           "store": "Osmanağa Kadıköy Istanbul",
           "unit_price": "99,50 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -359,8 +708,8 @@
           "full_name": "Orkide Ayçiçek Yağı 2 Lt",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "134,98 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -389,8 +738,8 @@
           "full_name": "Kırlangıç Ayçiçek Yağı Pet 5 Lt",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "89,80 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Hakmar",
@@ -402,8 +751,8 @@
           "full_name": "Kırlangıç Ayçiçek Yağı Pet 5 Lt",
           "store": "Ahmediye Üsküdar",
           "unit_price": "103,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -432,8 +781,8 @@
           "full_name": "Clear Şampuan 350 Ml",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "528,57 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:54",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Hakmar",
@@ -445,8 +794,8 @@
           "full_name": "Clear Şampuan 350 Ml",
           "store": "Ahmediye Üsküdar",
           "unit_price": "711,43 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:54",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -459,90 +808,47 @@
       "best_deal_price": 185.0
     },
     {
-      "id": "1ZC5",
-      "name": "Yudum Egemden Riviera Zeytinyağı 2 Lt",
-      "category": "Temel Gıda",
-      "size": "2 LT",
-      "image": "https://cdn.marketfiyati.org.tr/migros/4131096.jpg",
+      "id": "00XR",
+      "name": "Bingo Renkli Çamaşır Deterjanı 1.5 Kg",
+      "category": "Temizlik Ürünleri",
+      "size": "1.5 KG",
+      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30064748.png",
       "prices": [
         {
-          "market": "Migros",
-          "price": 729.95,
-          "regular_price": 729.95,
+          "market": "Hakmar",
+          "price": 139.0,
+          "regular_price": 139.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Yudum",
-          "full_name": "Yudum Egemden Riviera Zeytinyağı 2 Lt",
-          "store": "Çiçekçi M Migros",
-          "unit_price": "364,98 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Bingo",
+          "full_name": "Bingo Renkli Çamaşır Deterjanı 1.5 Kg",
+          "store": "Ahmediye Üsküdar",
+          "unit_price": "92,67 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 469.95,
-          "regular_price": 789.95,
-          "discount": true,
-          "discount_ratio": 0.4051,
-          "brand": "Yudum",
-          "full_name": "Yudum Egemden Riviera Zeytinyağı 2 Lt",
+          "price": 194.95,
+          "regular_price": 194.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Bingo",
+          "full_name": "Bingo Renkli Çamaşır Deterjanı 1.5 Kg",
           "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "234,98 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "129,97 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "Migros",
-      "cheapest_price": 729.95,
-      "cheapest_brand": "Yudum",
-      "max_savings": 60.0,
-      "savings_percent": 7.6,
-      "has_discount": true,
-      "best_deal_market": "CarrefourSA",
-      "best_deal_price": 469.95
-    },
-    {
-      "id": "2A3B",
-      "name": "Pril Limonlu Sıvı Bulaşık Deterjanı 4 Kg",
-      "category": "Temizlik Ürünleri",
-      "size": "4 KG",
-      "image": "https://cdn.marketfiyati.org.tr/hakmarimages/1006538.png",
-      "prices": [
-        {
-          "market": "Tarım Kredi",
-          "price": 299.9,
-          "regular_price": 299.9,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Pril",
-          "full_name": "Pril Limonlu Sıvı Bulaşık Deterjanı 4 Kg",
-          "store": "Istanbul Kadıköy Market",
-          "unit_price": "74,97 ₺/Kg",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "Hakmar",
-          "price": 359.0,
-          "regular_price": 359.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Pril",
-          "full_name": "Pril Limonlu Sıvı Bulaşık Deterjanı 4 Kg",
-          "store": "Ahmediye Üsküdar",
-          "unit_price": "89,75 ₺/Kg",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Tarım Kredi",
-      "cheapest_price": 299.9,
-      "cheapest_brand": "Pril",
-      "max_savings": 59.1,
-      "savings_percent": 16.5,
+      "cheapest_market": "Hakmar",
+      "cheapest_price": 139.0,
+      "cheapest_brand": "Bingo",
+      "max_savings": 55.95,
+      "savings_percent": 28.7,
       "has_discount": false,
-      "best_deal_market": "Tarım Kredi",
-      "best_deal_price": 299.9
+      "best_deal_market": "Hakmar",
+      "best_deal_price": 139.0
     },
     {
       "id": "1L60",
@@ -561,8 +867,8 @@
           "full_name": "Elidor Şampuan Çeşitleri 400 Ml",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "410,00 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Tarım Kredi",
@@ -574,8 +880,8 @@
           "full_name": "Elidor Şampuan Çeşitleri 400 Ml",
           "store": "Istanbul Kadıköy Market",
           "unit_price": "547,50 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -588,103 +894,47 @@
       "best_deal_price": 164.0
     },
     {
-      "id": "1TZU",
-      "name": "İpek Normal Saçlar İçin Şampuan 480 Ml",
-      "category": "Kişisel Bakım",
-      "size": "480 ML",
-      "image": "",
-      "prices": [
-        {
-          "market": "Tarım Kredi",
-          "price": 49.9,
-          "regular_price": 49.9,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İpek",
-          "full_name": "İpek Normal Saçlar İçin Şampuan 480 Ml",
-          "store": "Istanbul Kadıköy Market",
-          "unit_price": "103,96 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "A101",
-          "price": 99.5,
-          "regular_price": 99.5,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İpek",
-          "full_name": "İpek Normal Saçlar İçin Şampuan 480 Ml",
-          "store": "Çiçekçi Üsküdar Istanbul",
-          "unit_price": "207,29 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "ŞOK",
-          "price": 99.5,
-          "regular_price": 99.5,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İpek",
-          "full_name": "İpek Normal Saçlar İçin Şampuan 480 Ml",
-          "store": "Şok Minifevziçakmak",
-          "unit_price": "207,29 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Tarım Kredi",
-      "cheapest_price": 49.9,
-      "cheapest_brand": "İpek",
-      "max_savings": 49.6,
-      "savings_percent": 49.8,
-      "has_discount": false,
-      "best_deal_market": "Tarım Kredi",
-      "best_deal_price": 49.9
-    },
-    {
-      "id": "1IOQ",
-      "name": "Fairy Sıvı Bulaşık Deterjanı 650 Ml",
+      "id": "040B",
+      "name": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
       "category": "Temizlik Ürünleri",
-      "size": "650 ML",
-      "image": "https://cdn.marketfiyati.org.tr/bimimages/1201435.png",
+      "size": "",
+      "image": "https://cdn.marketfiyati.org.tr/a101/23001630.jpg",
       "prices": [
-        {
-          "market": "Hakmar",
-          "price": 99.9,
-          "regular_price": 99.9,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Fairy",
-          "full_name": "Fairy Sıvı Bulaşık Deterjanı 650 Ml",
-          "store": "Ahmediye Üsküdar",
-          "unit_price": "153,69 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
         {
           "market": "BİM",
-          "price": 149.0,
-          "regular_price": 149.0,
+          "price": 265.0,
+          "regular_price": 265.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Fairy",
-          "full_name": "Fairy Sıvı Bulaşık Deterjanı 650 Ml",
+          "brand": "Maylo",
+          "full_name": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
           "store": "Çiçekçi Üsküdar",
-          "unit_price": "229,23 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "6,62 ₺/Adet",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Tarım Kredi",
+          "price": 319.0,
+          "regular_price": 319.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Maylo",
+          "full_name": "Maylo Bambu 3 Katlı Tuvalet Kağıdı 40 Adet",
+          "store": "Istanbul Kadıköy Market",
+          "unit_price": "7,97 ₺/Adet",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "Hakmar",
-      "cheapest_price": 99.9,
-      "cheapest_brand": "Fairy",
-      "max_savings": 49.1,
-      "savings_percent": 33.0,
+      "cheapest_market": "BİM",
+      "cheapest_price": 265.0,
+      "cheapest_brand": "Maylo",
+      "max_savings": 54.0,
+      "savings_percent": 16.9,
       "has_discount": false,
-      "best_deal_market": "Hakmar",
-      "best_deal_price": 99.9
+      "best_deal_market": "BİM",
+      "best_deal_price": 265.0
     },
     {
       "id": "1WA9",
@@ -703,8 +953,8 @@
           "full_name": "Türkşeker Toz Şeker 3 Kg",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "48,00 ₺/Kg",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
@@ -716,8 +966,8 @@
           "full_name": "Türkşeker Toz Şeker 3 Kg",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "63,17 ₺/Kg",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -730,12 +980,25 @@
       "best_deal_price": 144.0
     },
     {
-      "id": "1SO9",
-      "name": "Ofçay Tiryaki Siyah Çay 1 Kg",
+      "id": "0DGL",
+      "name": "Ofçay Tiryaki Dökme Çay 1 Kg",
       "category": "İçecek",
       "size": "1 KG",
-      "image": "https://cdn.marketfiyati.org.tr/carrefour/30284486.jpg",
+      "image": "",
       "prices": [
+        {
+          "market": "BİM",
+          "price": 349.0,
+          "regular_price": 349.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Ofçay",
+          "full_name": "Ofçay Tiryaki Dökme Çay 1 Kg",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "349,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
         {
           "market": "Hakmar",
           "price": 349.0,
@@ -743,11 +1006,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Ofçay",
-          "full_name": "Ofçay Tiryaki Siyah Çay 1 Kg",
+          "full_name": "Ofçay Tiryaki Dökme Çay 1 Kg",
           "store": "Ahmediye Üsküdar",
           "unit_price": "349,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -756,14 +1019,27 @@
           "discount": true,
           "discount_ratio": 0.2948,
           "brand": "Ofçay",
-          "full_name": "Ofçay Tiryaki Siyah Çay 1 Kg",
+          "full_name": "Ofçay Tiryaki Dökme Çay 1 Kg",
           "store": "Istanbul Moda Caddesı Mını",
           "unit_price": "275,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 299.95,
+          "regular_price": 389.95,
+          "discount": true,
+          "discount_ratio": 0.2308,
+          "brand": "Ofçay",
+          "full_name": "Ofçay Tiryaki Dökme Çay 1 Kg",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "299,95 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "Hakmar",
+      "cheapest_market": "BİM",
       "cheapest_price": 349.0,
       "cheapest_brand": "Ofçay",
       "max_savings": 40.95,
@@ -773,11 +1049,110 @@
       "best_deal_price": 275.0
     },
     {
-      "id": "1R0P",
+      "id": "06DD",
+      "name": "Papia Biocare Tuvalet Kağıdı 16 Adet",
+      "category": "Temizlik Ürünleri",
+      "size": "",
+      "image": "",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 299.0,
+          "regular_price": 299.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Papia",
+          "full_name": "Papia Biocare Tuvalet Kağıdı 16 Adet",
+          "store": "Kostak Ümraniye",
+          "unit_price": "18,69 ₺/Adet",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 339.95,
+          "regular_price": 339.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Papia",
+          "full_name": "Papia Biocare Tuvalet Kağıdı 16 Adet",
+          "store": "Kadıköy Caferağa M Migros",
+          "unit_price": "21,25 ₺/Adet",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 299.0,
+      "cheapest_brand": "Papia",
+      "max_savings": 40.95,
+      "savings_percent": 12.0,
+      "has_discount": false,
+      "best_deal_market": "A101",
+      "best_deal_price": 299.0
+    },
+    {
+      "id": "09HU",
+      "name": "Cafe Crown Türk Kahvesi 100 Gr",
+      "category": "İçecek",
+      "size": "100 GR",
+      "image": "https://cdn.marketfiyati.org.tr/a101/30000975.jpg",
+      "prices": [
+        {
+          "market": "BİM",
+          "price": 59.0,
+          "regular_price": 59.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Cafe Crown",
+          "full_name": "Cafe Crown Türk Kahvesi 100 Gr",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "590,00 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "A101",
+          "price": 69.5,
+          "regular_price": 69.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Cafe Crown",
+          "full_name": "Cafe Crown Türk Kahvesi 100 Gr",
+          "store": "Kostak Ümraniye",
+          "unit_price": "695,00 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 64.95,
+          "regular_price": 99.5,
+          "discount": true,
+          "discount_ratio": 0.3472,
+          "brand": "Cafe Crown",
+          "full_name": "Cafe Crown Türk Kahvesi 100 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "649,50 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "BİM",
+      "cheapest_price": 59.0,
+      "cheapest_brand": "Cafe Crown",
+      "max_savings": 40.5,
+      "savings_percent": 40.7,
+      "has_discount": true,
+      "best_deal_market": "BİM",
+      "best_deal_price": 59.0
+    },
+    {
+      "id": "1IVC",
       "name": "Colgate Optik Beyaz Diş Macunu 75 Ml",
       "category": "Kişisel Bakım",
       "size": "75 ML",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30019285.png",
+      "image": "",
       "prices": [
         {
           "market": "Migros",
@@ -789,8 +1164,8 @@
           "full_name": "Colgate Optik Beyaz Diş Macunu 75 Ml",
           "store": "Kadıköy Caferağa M Migros",
           "unit_price": "5.599,33 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -802,8 +1177,8 @@
           "full_name": "Colgate Optik Beyaz Diş Macunu 75 Ml",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "3.066,40 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -816,60 +1191,60 @@
       "best_deal_price": 229.98
     },
     {
-      "id": "0YT7",
-      "name": "Yudum Ayçiçek Yağı 2 Lt",
-      "category": "Temel Gıda",
-      "size": "2 LT",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30099933.png",
+      "id": "06IT",
+      "name": "Sek Yüksek Proteinli Süt 1 Lt",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "1 LT",
+      "image": "",
       "prices": [
         {
-          "market": "Hakmar",
-          "price": 299.0,
-          "regular_price": 299.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Yudum",
-          "full_name": "Yudum Ayçiçek Yağı 2 Lt",
-          "store": "Ahmediye Üsküdar",
-          "unit_price": "149,50 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "market": "BİM",
+          "price": 69.0,
+          "regular_price": 79.0,
+          "discount": true,
+          "discount_ratio": 0.1266,
+          "brand": "Sek",
+          "full_name": "Sek Yüksek Proteinli Süt 1 Lt",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "69,00 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
-          "price": 333.95,
-          "regular_price": 333.95,
+          "price": 111.95,
+          "regular_price": 111.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Yudum",
-          "full_name": "Yudum Ayçiçek Yağı 2 Lt",
+          "brand": "Sek",
+          "full_name": "Sek Yüksek Proteinli Süt 1 Lt",
           "store": "Çiçekçi M Migros",
-          "unit_price": "166,98 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "111,95 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 333.95,
-          "regular_price": 333.95,
+          "price": 114.95,
+          "regular_price": 114.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Yudum",
-          "full_name": "Yudum Ayçiçek Yağı 2 Lt",
+          "brand": "Sek",
+          "full_name": "Sek Yüksek Proteinli Süt 1 Lt",
           "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "166,98 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "114,95 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "Hakmar",
-      "cheapest_price": 299.0,
-      "cheapest_brand": "Yudum",
-      "max_savings": 34.95,
-      "savings_percent": 10.5,
-      "has_discount": false,
-      "best_deal_market": "Hakmar",
-      "best_deal_price": 299.0
+      "cheapest_market": "BİM",
+      "cheapest_price": 79.0,
+      "cheapest_brand": "Sek",
+      "max_savings": 35.95,
+      "savings_percent": 31.3,
+      "has_discount": true,
+      "best_deal_market": "BİM",
+      "best_deal_price": 69.0
     },
     {
       "id": "1I61",
@@ -888,8 +1263,8 @@
           "full_name": "Tat Domates Salçası 830 Gr",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "83,13 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
@@ -901,8 +1276,21 @@
           "full_name": "Tat Domates Salçası 830 Gr",
           "store": "Kostak Ümraniye",
           "unit_price": "83,73 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Hakmar",
+          "price": 89.5,
+          "regular_price": 89.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Domates Salçası 830 Gr",
+          "store": "Ahmediye Üsküdar",
+          "unit_price": "107,83 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -914,8 +1302,8 @@
           "full_name": "Tat Domates Salçası 830 Gr",
           "store": "Şok Minifevziçakmak",
           "unit_price": "119,28 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -927,8 +1315,8 @@
           "full_name": "Tat Domates Salçası 830 Gr",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "90,36 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -940,8 +1328,8 @@
           "full_name": "Tat Domates Salçası 830 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "120,42 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -970,8 +1358,8 @@
           "full_name": "Eker Çırpılmış Yoğurt 500 Gr",
           "store": "Rıhtım Kadıköy Istanbul",
           "unit_price": "139,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -983,8 +1371,8 @@
           "full_name": "Eker Çırpılmış Yoğurt 500 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "159,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -996,8 +1384,8 @@
           "full_name": "Eker Çırpılmış Yoğurt 500 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "199,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -1010,47 +1398,103 @@
       "best_deal_price": 69.5
     },
     {
-      "id": "1MKC",
-      "name": "Starbucks Türk Kahvesi Veranda Blend 100 Gr",
-      "category": "İçecek",
-      "size": "100 GR",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30425990.png",
+      "id": "07XH",
+      "name": "Perwoll Hızlı Yıkama Sıvı Çamaşır Deterjanı 2 Lt",
+      "category": "Temizlik Ürünleri",
+      "size": "2 LT",
+      "image": "",
       "prices": [
-        {
-          "market": "CarrefourSA",
-          "price": 94.95,
-          "regular_price": 189.95,
-          "discount": true,
-          "discount_ratio": 0.5001,
-          "brand": "Starbucks",
-          "full_name": "Starbucks Türk Kahvesi Veranda Blend 100 Gr",
-          "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "949,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
         {
           "market": "Migros",
           "price": 219.95,
           "regular_price": 219.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Starbucks",
-          "full_name": "Starbucks Türk Kahvesi Veranda Blend 100 Gr",
-          "store": "Kadıköy Çarşı M Migros",
-          "unit_price": "2.199,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Perwoll",
+          "full_name": "Perwoll Hızlı Yıkama Sıvı Çamaşır Deterjanı 2 Lt",
+          "store": "Mjet Üsküdar Paşakapısı",
+          "unit_price": "109,97 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 249.95,
+          "regular_price": 249.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Perwoll",
+          "full_name": "Perwoll Hızlı Yıkama Sıvı Çamaşır Deterjanı 2 Lt",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "124,97 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "CarrefourSA",
-      "cheapest_price": 189.95,
-      "cheapest_brand": "Starbucks",
+      "cheapest_market": "Migros",
+      "cheapest_price": 219.95,
+      "cheapest_brand": "Perwoll",
       "max_savings": 30.0,
-      "savings_percent": 13.6,
+      "savings_percent": 12.0,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 219.95
+    },
+    {
+      "id": "1QLD",
+      "name": "Hisar Türk Kahvesi 100 Gr",
+      "category": "İçecek",
+      "size": "100 GR",
+      "image": "https://cdn.marketfiyati.org.tr/migros/3211954.jpg",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 69.5,
+          "regular_price": 69.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Hisar",
+          "full_name": "Hisar Türk Kahvesi 100 Gr",
+          "store": "Doğanevler Ümraniye Istanbul",
+          "unit_price": "695,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 65.0,
+          "regular_price": 96.95,
+          "discount": true,
+          "discount_ratio": 0.3296,
+          "brand": "Hisar",
+          "full_name": "Hisar Türk Kahvesi 100 Gr",
+          "store": "Istanbul Moda Caddesı Mını",
+          "unit_price": "650,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 97.0,
+          "regular_price": 97.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Hisar",
+          "full_name": "Hisar Türk Kahvesi 100 Gr",
+          "store": "Moda M Migros",
+          "unit_price": "970,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 69.5,
+      "cheapest_brand": "Hisar",
+      "max_savings": 27.5,
+      "savings_percent": 28.4,
       "has_discount": true,
       "best_deal_market": "CarrefourSA",
-      "best_deal_price": 94.95
+      "best_deal_price": 65.0
     },
     {
       "id": "2166",
@@ -1069,8 +1513,8 @@
           "full_name": "Pastavilla Dirsek Makarna 500 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "51,80 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1082,8 +1526,8 @@
           "full_name": "Pastavilla Dirsek Makarna 500 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "105,90 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -1096,47 +1540,90 @@
       "best_deal_price": 25.9
     },
     {
-      "id": "21HD",
-      "name": "Balküpü Toz Şeker 5 Kg",
-      "category": "Temel Gıda",
-      "size": "5 KG",
-      "image": "https://cdn.marketfiyati.org.tr/a101/14001959.jpg",
+      "id": "256V",
+      "name": "Kocatepe Türk Kahvesi 250 Gr",
+      "category": "İçecek",
+      "size": "250 GR",
+      "image": "https://cdn.marketfiyati.org.tr/a101images/30000601.png",
       "prices": [
         {
-          "market": "CarrefourSA",
-          "price": 254.95,
-          "regular_price": 254.95,
+          "market": "BİM",
+          "price": 159.0,
+          "regular_price": 159.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Balküpü",
-          "full_name": "Balküpü Toz Şeker 5 Kg",
-          "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "50,99 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Kocatepe",
+          "full_name": "Kocatepe Türk Kahvesi 250 Gr",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "636,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
-          "price": 279.5,
-          "regular_price": 279.5,
+          "price": 185.0,
+          "regular_price": 185.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Balküpü",
-          "full_name": "Balküpü Toz Şeker 5 Kg",
-          "store": "Çiçekçi Üsküdar Istanbul",
-          "unit_price": "55,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Kocatepe",
+          "full_name": "Kocatepe Türk Kahvesi 250 Gr",
+          "store": "Kostak Ümraniye",
+          "unit_price": "740,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "CarrefourSA",
-      "cheapest_price": 254.95,
-      "cheapest_brand": "Balküpü",
-      "max_savings": 24.55,
-      "savings_percent": 8.8,
+      "cheapest_market": "BİM",
+      "cheapest_price": 159.0,
+      "cheapest_brand": "Kocatepe",
+      "max_savings": 26.0,
+      "savings_percent": 14.1,
       "has_discount": false,
-      "best_deal_market": "CarrefourSA",
-      "best_deal_price": 254.95
+      "best_deal_market": "BİM",
+      "best_deal_price": 159.0
+    },
+    {
+      "id": "1KQV",
+      "name": "Sensodyne Florürlü Diş Macunu 100 Ml",
+      "category": "Kişisel Bakım",
+      "size": "100 ML",
+      "image": "https://cdn.marketfiyati.org.tr/migros/34013716.jpg",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 219.0,
+          "regular_price": 219.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Sensodyne",
+          "full_name": "Sensodyne Florürlü Diş Macunu 100 Ml",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "2.190,00 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 183.71,
+          "regular_price": 244.95,
+          "discount": true,
+          "discount_ratio": 0.25,
+          "brand": "Sensodyne",
+          "full_name": "Sensodyne Florürlü Diş Macunu 100 Ml",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "1.837,10 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 219.0,
+      "cheapest_brand": "Sensodyne",
+      "max_savings": 25.95,
+      "savings_percent": 10.6,
+      "has_discount": true,
+      "best_deal_market": "Migros",
+      "best_deal_price": 183.71
     },
     {
       "id": "1PU8",
@@ -1155,8 +1642,8 @@
           "full_name": "Duru Pilavlık Bulgur 1 Kg",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "55,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -1168,8 +1655,8 @@
           "full_name": "Duru Pilavlık Bulgur 1 Kg",
           "store": "Sirkeci",
           "unit_price": "75,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1181,8 +1668,8 @@
           "full_name": "Duru Pilavlık Bulgur 1 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "49,95 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -1194,8 +1681,8 @@
           "full_name": "Duru Pilavlık Bulgur 1 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "75,95 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -1208,120 +1695,64 @@
       "best_deal_price": 49.95
     },
     {
-      "id": "1MSN",
-      "name": "Sensodyne Diş Macunu 100 Ml",
-      "category": "Kişisel Bakım",
-      "size": "100 ML",
-      "image": "https://cdn.marketfiyati.org.tr/hakmar/1007700.jpg",
+      "id": "01P3",
+      "name": "İçim Süt 1 Lt",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "1 LT",
+      "image": "https://cdn.marketfiyati.org.tr/bim/1714131.jpg",
       "prices": [
-        {
-          "market": "Hakmar",
-          "price": 199.0,
-          "regular_price": 199.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Sensodyne",
-          "full_name": "Sensodyne Diş Macunu 100 Ml",
-          "store": "Ahmediye Üsküdar",
-          "unit_price": "1.990,00 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "BİM",
-          "price": 219.0,
-          "regular_price": 219.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Sensodyne",
-          "full_name": "Sensodyne Diş Macunu 100 Ml",
-          "store": "Çiçekçi Üsküdar",
-          "unit_price": "2.190,00 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Hakmar",
-      "cheapest_price": 199.0,
-      "cheapest_brand": "Sensodyne",
-      "max_savings": 20.0,
-      "savings_percent": 9.1,
-      "has_discount": false,
-      "best_deal_market": "Hakmar",
-      "best_deal_price": 199.0
-    },
-    {
-      "id": "1P8W",
-      "name": "Arbella Burgu Makarna 500 Gr",
-      "category": "Temel Gıda",
-      "size": "500 GR",
-      "image": "https://cdn.marketfiyati.org.tr/a101/14002518.jpg",
-      "prices": [
-        {
-          "market": "BİM",
-          "price": 17.0,
-          "regular_price": 17.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Arbella",
-          "full_name": "Arbella Burgu Makarna 500 Gr",
-          "store": "Çiçekçi Üsküdar",
-          "unit_price": "34,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
         {
           "market": "A101",
-          "price": 23.5,
-          "regular_price": 23.5,
+          "price": 59.5,
+          "regular_price": 59.5,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Arbella",
-          "full_name": "Arbella Burgu Makarna 500 Gr",
-          "store": "Çiçekçi Üsküdar Istanbul",
-          "unit_price": "47,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "İçim",
+          "full_name": "İçim Süt 1 Lt",
+          "store": "Şahap Gürler Kadıköy Istanbul",
+          "unit_price": "59,50 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
-          "price": 36.95,
-          "regular_price": 36.95,
+          "price": 74.5,
+          "regular_price": 74.5,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Arbella",
-          "full_name": "Arbella Burgu Makarna 500 Gr",
+          "brand": "İçim",
+          "full_name": "İçim Süt 1 Lt",
           "store": "Çiçekçi M Migros",
-          "unit_price": "73,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "74,50 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 36.95,
-          "regular_price": 36.95,
+          "price": 79.95,
+          "regular_price": 79.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Arbella",
-          "full_name": "Arbella Burgu Makarna 500 Gr",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "73,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "İçim",
+          "full_name": "İçim Süt 1 Lt",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "79,95 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "BİM",
-      "cheapest_price": 17.0,
-      "cheapest_brand": "Arbella",
-      "max_savings": 19.95,
-      "savings_percent": 54.0,
+      "cheapest_market": "A101",
+      "cheapest_price": 59.5,
+      "cheapest_brand": "İçim",
+      "max_savings": 20.45,
+      "savings_percent": 25.6,
       "has_discount": false,
-      "best_deal_market": "BİM",
-      "best_deal_price": 17.0
+      "best_deal_market": "A101",
+      "best_deal_price": 59.5
     },
     {
       "id": "1IO9",
-      "name": "Kocatepe Türk Kahvesi 100 Gr",
+      "name": "Kocatepe 1949 Türk Kahvesi 100 Gr",
       "category": "İçecek",
       "size": "100 GR",
       "image": "https://cdn.marketfiyati.org.tr/sokimages/88169.jpg",
@@ -1333,11 +1764,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Kocatepe",
-          "full_name": "Kocatepe Türk Kahvesi 100 Gr",
+          "full_name": "Kocatepe 1949 Türk Kahvesi 100 Gr",
           "store": "Istanbul Kadıköy Market",
           "unit_price": "895,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -1346,11 +1777,24 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Kocatepe",
-          "full_name": "Kocatepe Türk Kahvesi 100 Gr",
+          "full_name": "Kocatepe 1949 Türk Kahvesi 100 Gr",
           "store": "Osmanağa",
           "unit_price": "1.040,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 106.95,
+          "regular_price": 106.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Kocatepe",
+          "full_name": "Kocatepe 1949 Türk Kahvesi 100 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "1.069,50 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1359,11 +1803,11 @@
           "discount": true,
           "discount_ratio": 0.3052,
           "brand": "Kocatepe",
-          "full_name": "Kocatepe Türk Kahvesi 100 Gr",
+          "full_name": "Kocatepe 1949 Türk Kahvesi 100 Gr",
           "store": "Istanbul Kadıköy Hasırcıbaşı",
           "unit_price": "750,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Tarım Kredi",
@@ -1374,6 +1818,75 @@
       "has_discount": true,
       "best_deal_market": "CarrefourSA",
       "best_deal_price": 75.0
+    },
+    {
+      "id": "0BPE",
+      "name": "Arbella Burgu Makarna 500 Gr",
+      "category": "Temel Gıda",
+      "size": "500 GR",
+      "image": "",
+      "prices": [
+        {
+          "market": "BİM",
+          "price": 19.5,
+          "regular_price": 19.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Arbella",
+          "full_name": "Arbella Burgu Makarna 500 Gr",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "39,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "A101",
+          "price": 23.5,
+          "regular_price": 23.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Arbella",
+          "full_name": "Arbella Burgu Makarna 500 Gr",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "47,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 36.95,
+          "regular_price": 36.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Arbella",
+          "full_name": "Arbella Burgu Makarna 500 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "73,90 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 36.95,
+          "regular_price": 36.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Arbella",
+          "full_name": "Arbella Burgu Makarna 500 Gr",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "73,90 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "BİM",
+      "cheapest_price": 19.5,
+      "cheapest_brand": "Arbella",
+      "max_savings": 17.45,
+      "savings_percent": 47.2,
+      "has_discount": false,
+      "best_deal_market": "BİM",
+      "best_deal_price": 19.5
     },
     {
       "id": "12DI",
@@ -1392,8 +1905,8 @@
           "full_name": "Balküpü Toz Şeker 3 Kg",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "57,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1405,8 +1918,8 @@
           "full_name": "Balküpü Toz Şeker 3 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "63,32 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -1417,62 +1930,6 @@
       "has_discount": false,
       "best_deal_market": "A101",
       "best_deal_price": 172.5
-    },
-    {
-      "id": "20R6",
-      "name": "Mutlu Burgu Makarna 500 Gr",
-      "category": "Temel Gıda",
-      "size": "500 GR",
-      "image": "https://cdn.marketfiyati.org.tr/carrefour/30451015.jpg",
-      "prices": [
-        {
-          "market": "A101",
-          "price": 19.75,
-          "regular_price": 19.75,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Mutlu",
-          "full_name": "Mutlu Burgu Makarna 500 Gr",
-          "store": "Osmanağa Kadıköy Istanbul",
-          "unit_price": "39,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "Migros",
-          "price": 27.71,
-          "regular_price": 36.95,
-          "discount": true,
-          "discount_ratio": 0.2501,
-          "brand": "Mutlu",
-          "full_name": "Mutlu Burgu Makarna 500 Gr",
-          "store": "Çiçekçi M Migros",
-          "unit_price": "55,42 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 36.95,
-          "regular_price": 36.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Mutlu",
-          "full_name": "Mutlu Burgu Makarna 500 Gr",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "73,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "A101",
-      "cheapest_price": 19.75,
-      "cheapest_brand": "Mutlu",
-      "max_savings": 17.2,
-      "savings_percent": 46.5,
-      "has_discount": true,
-      "best_deal_market": "A101",
-      "best_deal_price": 19.75
     },
     {
       "id": "16E9",
@@ -1491,8 +1948,8 @@
           "full_name": "Biryağ Ayçiçek Yağı 1 Lt",
           "store": "Ahmediye Üsküdar",
           "unit_price": "139,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1504,8 +1961,8 @@
           "full_name": "Biryağ Ayçiçek Yağı 1 Lt",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "154,95 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Hakmar",
@@ -1534,8 +1991,8 @@
           "full_name": "Tat Köftelik Bulgur 1 Kg",
           "store": "Rıhtım Kadıköy Istanbul",
           "unit_price": "44,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1547,8 +2004,8 @@
           "full_name": "Tat Köftelik Bulgur 1 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "59,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -1577,8 +2034,8 @@
           "full_name": "Filiz Fiyonk Makarna 500 Gr",
           "store": "Şok Minifevziçakmak",
           "unit_price": "60,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "BİM",
@@ -1590,8 +2047,8 @@
           "full_name": "Filiz Fiyonk Makarna 500 Gr",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "59,50 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -1603,8 +2060,8 @@
           "full_name": "Filiz Fiyonk Makarna 500 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "83,90 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1616,8 +2073,8 @@
           "full_name": "Filiz Fiyonk Makarna 500 Gr",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "83,90 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "ŞOK",
@@ -1630,67 +2087,11 @@
       "best_deal_price": 29.75
     },
     {
-      "id": "1LPE",
-      "name": "İçim Organik Süt 1 Lt",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "1 LT",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30220386.png",
-      "prices": [
-        {
-          "market": "ŞOK",
-          "price": 88.5,
-          "regular_price": 88.5,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Organik Süt 1 Lt",
-          "store": "Paşakapısı",
-          "unit_price": "88,50 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "Migros",
-          "price": 99.95,
-          "regular_price": 99.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Organik Süt 1 Lt",
-          "store": "Moda M Migros",
-          "unit_price": "99,95 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 99.95,
-          "regular_price": 99.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Organik Süt 1 Lt",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "99,95 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "ŞOK",
-      "cheapest_price": 88.5,
-      "cheapest_brand": "İçim",
-      "max_savings": 11.45,
-      "savings_percent": 11.5,
-      "has_discount": false,
-      "best_deal_market": "ŞOK",
-      "best_deal_price": 88.5
-    },
-    {
-      "id": "1WJS",
-      "name": "Pantene Kepek Karşıtı Şampuan 400 Ml",
+      "id": "1WLE",
+      "name": "Pantene Dökülme Karşıtı Şampuan 400 Ml",
       "category": "Kişisel Bakım",
       "size": "400 ML",
-      "image": "https://cdn.marketfiyati.org.tr/a101/24005644.jpg",
+      "image": "https://cdn.marketfiyati.org.tr/a101/24005643.jpg",
       "prices": [
         {
           "market": "A101",
@@ -1699,11 +2100,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Pantene",
-          "full_name": "Pantene Kepek Karşıtı Şampuan 400 Ml",
+          "full_name": "Pantene Dökülme Karşıtı Şampuan 400 Ml",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "622,50 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -1712,11 +2113,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Pantene",
-          "full_name": "Pantene Kepek Karşıtı Şampuan 400 Ml",
+          "full_name": "Pantene Dökülme Karşıtı Şampuan 400 Ml",
           "store": "Şok Minifevziçakmak",
           "unit_price": "622,50 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -1725,11 +2126,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Pantene",
-          "full_name": "Pantene Kepek Karşıtı Şampuan 400 Ml",
+          "full_name": "Pantene Dökülme Karşıtı Şampuan 400 Ml",
           "store": "Çiçekçi M Migros",
           "unit_price": "649,88 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -1743,7 +2144,7 @@
     },
     {
       "id": "1PK8",
-      "name": "Türkşeker Toz Şeker 5 Kg",
+      "name": "Türkşeker Kristal Toz Şeker 5 Kg",
       "category": "Temel Gıda",
       "size": "5 KG",
       "image": "https://cdn.marketfiyati.org.tr/sok/92164.jpg",
@@ -1755,11 +2156,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Türkşeker",
-          "full_name": "Türkşeker Toz Şeker 5 Kg",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "47,80 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -1768,11 +2169,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Türkşeker",
-          "full_name": "Türkşeker Toz Şeker 5 Kg",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
           "store": "Sakız Skcaferağa",
           "unit_price": "47,80 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "BİM",
@@ -1781,11 +2182,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Türkşeker",
-          "full_name": "Türkşeker Toz Şeker 5 Kg",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "47,80 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Tarım Kredi",
@@ -1794,11 +2195,37 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Türkşeker",
-          "full_name": "Türkşeker Toz Şeker 5 Kg",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
           "store": "Istanbul Kadıköy Market",
           "unit_price": "47,98 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Hakmar",
+          "price": 249.0,
+          "regular_price": 249.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Türkşeker",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
+          "store": "Ahmediye Üsküdar",
+          "unit_price": "49,80 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 249.95,
+          "regular_price": 249.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Türkşeker",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "49,99 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -1807,11 +2234,11 @@
           "discount": false,
           "discount_ratio": 0,
           "brand": "Türkşeker",
-          "full_name": "Türkşeker Toz Şeker 5 Kg",
+          "full_name": "Türkşeker Kristal Toz Şeker 5 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "49,99 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -1824,47 +2251,47 @@
       "best_deal_price": 239.0
     },
     {
-      "id": "1L07",
-      "name": "Kebir Köy Tereyağı 500 Gr",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "500 GR",
-      "image": "https://cdn.marketfiyati.org.tr/tarim_kredi/129668.jpg",
+      "id": "11Q2",
+      "name": "Türkşeker Kristal Toz Şeker 1 Kg",
+      "category": "Temel Gıda",
+      "size": "1 KG",
+      "image": "https://cdn.marketfiyati.org.tr/tarimkrediimages/110680.png",
       "prices": [
         {
-          "market": "CarrefourSA",
-          "price": 385.95,
-          "regular_price": 444.95,
-          "discount": true,
-          "discount_ratio": 0.1326,
-          "brand": "Kebir",
-          "full_name": "Kebir Köy Tereyağı 500 Gr",
-          "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "771,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "Tarım Kredi",
-          "price": 455.0,
-          "regular_price": 455.0,
+          "market": "Migros",
+          "price": 54.95,
+          "regular_price": 54.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Kebir",
-          "full_name": "Kebir Köy Tereyağı 500 Gr",
-          "store": "Istanbul Kadıköy Market",
-          "unit_price": "910,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Türkşeker",
+          "full_name": "Türkşeker Kristal Toz Şeker 1 Kg",
+          "store": "Mjet Üsküdar Paşakapısı",
+          "unit_price": "54,95 ₺/Kg",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "A101",
+          "price": 65.0,
+          "regular_price": 65.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Türkşeker",
+          "full_name": "Türkşeker Kristal Toz Şeker 1 Kg",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "65,00 ₺/Kg",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "CarrefourSA",
-      "cheapest_price": 444.95,
-      "cheapest_brand": "Kebir",
+      "cheapest_market": "Migros",
+      "cheapest_price": 54.95,
+      "cheapest_brand": "Türkşeker",
       "max_savings": 10.05,
-      "savings_percent": 2.2,
-      "has_discount": true,
-      "best_deal_market": "CarrefourSA",
-      "best_deal_price": 385.95
+      "savings_percent": 15.5,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 54.95
     },
     {
       "id": "20FP",
@@ -1883,8 +2310,8 @@
           "full_name": "Mutlu Penne Makarna 500 Gr",
           "store": "Ahmediye Üsküdar",
           "unit_price": "59,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "BİM",
@@ -1896,8 +2323,8 @@
           "full_name": "Mutlu Penne Makarna 500 Gr",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "49,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -1909,21 +2336,21 @@
           "full_name": "Mutlu Penne Makarna 500 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "55,42 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 36.95,
+          "price": 30.0,
           "regular_price": 36.95,
-          "discount": false,
-          "discount_ratio": 0,
+          "discount": true,
+          "discount_ratio": 0.1881,
           "brand": "Mutlu",
           "full_name": "Mutlu Penne Makarna 500 Gr",
-          "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "73,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "store": "Istanbul Karaköy Mını",
+          "unit_price": "60,00 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Hakmar",
@@ -1934,6 +2361,49 @@
       "has_discount": true,
       "best_deal_market": "BİM",
       "best_deal_price": 24.5
+    },
+    {
+      "id": "0SH8",
+      "name": "Barilla Tam Buğday Kalem Makarna 400 Gr",
+      "category": "Temel Gıda",
+      "size": "400 GR",
+      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30150052.png",
+      "prices": [
+        {
+          "market": "CarrefourSA",
+          "price": 65.95,
+          "regular_price": 65.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Barilla",
+          "full_name": "Barilla Tam Buğday Kalem Makarna 400 Gr",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "164,87 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 72.95,
+          "regular_price": 72.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Barilla",
+          "full_name": "Barilla Tam Buğday Kalem Makarna 400 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "182,38 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "CarrefourSA",
+      "cheapest_price": 65.95,
+      "cheapest_brand": "Barilla",
+      "max_savings": 7.0,
+      "savings_percent": 9.6,
+      "has_discount": false,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 65.95
     },
     {
       "id": "1R1O",
@@ -1952,8 +2422,8 @@
           "full_name": "Frosch Yeşil Limonlu Bulaşık Deterjanı 750 Ml",
           "store": "Istanbul Kadıköy Hasırcıbaşı",
           "unit_price": "133,33 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -1965,8 +2435,8 @@
           "full_name": "Frosch Yeşil Limonlu Bulaşık Deterjanı 750 Ml",
           "store": "Moda M Migros",
           "unit_price": "239,93 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
@@ -1979,146 +2449,47 @@
       "best_deal_price": 100.0
     },
     {
-      "id": "1LUK",
-      "name": "İçim Organik Yoğurt 750 Gr",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "750 GR",
-      "image": "https://cdn.marketfiyati.org.tr/carrefour/30269369.jpg",
+      "id": "00HT",
+      "name": "Duru İçli Köftelik Bulgur 1 Kg",
+      "category": "Temel Gıda",
+      "size": "1 KG",
+      "image": "https://cdn.marketfiyati.org.tr/a101/14002621.jpg",
       "prices": [
         {
-          "market": "ŞOK",
-          "price": 103.5,
-          "regular_price": 103.5,
+          "market": "A101",
+          "price": 49.75,
+          "regular_price": 49.75,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Organik Yoğurt 750 Gr",
-          "store": "Şok Minifevziçakmak",
-          "unit_price": "138,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Duru",
+          "full_name": "Duru İçli Köftelik Bulgur 1 Kg",
+          "store": "Osmanağa Kadıköy Istanbul",
+          "unit_price": "49,75 ₺/Kg",
+          "source_time": "08.12.2026 10:53",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
-          "market": "Migros",
-          "price": 109.95,
-          "regular_price": 109.95,
+          "market": "BİM",
+          "price": 55.0,
+          "regular_price": 55.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Organik Yoğurt 750 Gr",
-          "store": "Kadıköy Çarşı M Migros",
-          "unit_price": "146,60 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 109.95,
-          "regular_price": 109.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Organik Yoğurt 750 Gr",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "146,60 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Duru",
+          "full_name": "Duru İçli Köftelik Bulgur 1 Kg",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "55,00 ₺/Kg",
+          "source_time": "08.12.2026 10:53",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "ŞOK",
-      "cheapest_price": 103.5,
-      "cheapest_brand": "İçim",
-      "max_savings": 6.45,
-      "savings_percent": 5.9,
+      "cheapest_market": "A101",
+      "cheapest_price": 49.75,
+      "cheapest_brand": "Duru",
+      "max_savings": 5.25,
+      "savings_percent": 9.5,
       "has_discount": false,
-      "best_deal_market": "ŞOK",
-      "best_deal_price": 103.5
-    },
-    {
-      "id": "1T9S",
-      "name": "İçim Süt 1 Lt",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "1 LT",
-      "image": "https://cdn.marketfiyati.org.tr/migros/11013025.jpg",
-      "prices": [
-        {
-          "market": "Migros",
-          "price": 74.5,
-          "regular_price": 74.5,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Süt 1 Lt",
-          "store": "Çiçekçi M Migros",
-          "unit_price": "74,50 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 79.95,
-          "regular_price": 79.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "İçim",
-          "full_name": "İçim Süt 1 Lt",
-          "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "79,95 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Migros",
-      "cheapest_price": 74.5,
-      "cheapest_brand": "İçim",
-      "max_savings": 5.45,
-      "savings_percent": 6.8,
-      "has_discount": false,
-      "best_deal_market": "Migros",
-      "best_deal_price": 74.5
-    },
-    {
-      "id": "1VLI",
-      "name": "Eker Probiyotik Yoğurt 900 Gr",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "900 GR",
-      "image": "https://cdn.marketfiyati.org.tr/a101images/12003207.png",
-      "prices": [
-        {
-          "market": "Migros",
-          "price": 139.95,
-          "regular_price": 139.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Eker",
-          "full_name": "Eker Probiyotik Yoğurt 900 Gr",
-          "store": "Moda M Migros",
-          "unit_price": "155,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 144.95,
-          "regular_price": 144.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Eker",
-          "full_name": "Eker Probiyotik Yoğurt 900 Gr",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "161,06 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Migros",
-      "cheapest_price": 139.95,
-      "cheapest_brand": "Eker",
-      "max_savings": 5.0,
-      "savings_percent": 3.4,
-      "has_discount": false,
-      "best_deal_market": "Migros",
-      "best_deal_price": 139.95
+      "best_deal_market": "A101",
+      "best_deal_price": 49.75
     },
     {
       "id": "20VU",
@@ -2137,8 +2508,8 @@
           "full_name": "Öncü Domates Salçası 1.65 Kg",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "142,42 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2150,8 +2521,8 @@
           "full_name": "Öncü Domates Salçası 1.65 Kg",
           "store": "Istanbul Kadıköy Hasırcıbaşı",
           "unit_price": "109,09 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -2163,8 +2534,8 @@
           "full_name": "Öncü Domates Salçası 1.65 Kg",
           "store": "Kadıköy Çarşı M Migros",
           "unit_price": "145,42 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -2193,8 +2564,8 @@
           "full_name": "Nar Toz Şeker 5 Kg",
           "store": "Mjet Kadıköy Rasımpaşa Istanbu",
           "unit_price": "54,99 ₺/Kg",
-          "source_time": "07.12.2026 09:39",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:51",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
@@ -2206,8 +2577,8 @@
           "full_name": "Nar Toz Şeker 5 Kg",
           "store": "Osmanağa Kadıköy Istanbul",
           "unit_price": "55,90 ₺/Kg",
-          "source_time": "07.12.2026 09:39",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:51",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2236,8 +2607,8 @@
           "full_name": "Colgate Total Nane Temizliği Diş Macunu 75 Ml",
           "store": "Çiçekçi M Migros",
           "unit_price": "3.666,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2249,8 +2620,8 @@
           "full_name": "Colgate Total Nane Temizliği Diş Macunu 75 Ml",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "1.853,07 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2263,11 +2634,97 @@
       "best_deal_price": 138.98
     },
     {
-      "id": "1PGX",
+      "id": "1QHB",
+      "name": "Danone Activia Ananaslı Yoğurt 400 Gr",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "400 GR",
+      "image": "https://cdn.marketfiyati.org.tr/sokimages/140139.png",
+      "prices": [
+        {
+          "market": "CarrefourSA",
+          "price": 125.95,
+          "regular_price": 125.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Danone",
+          "full_name": "Danone Activia Ananaslı Yoğurt 400 Gr",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "314,88 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 128.95,
+          "regular_price": 128.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Danone",
+          "full_name": "Danone Activia Ananaslı Yoğurt 400 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "322,38 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "CarrefourSA",
+      "cheapest_price": 125.95,
+      "cheapest_brand": "Danone",
+      "max_savings": 3.0,
+      "savings_percent": 2.3,
+      "has_discount": false,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 125.95
+    },
+    {
+      "id": "1I5D",
+      "name": "İçim Light Süt 1 Lt",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "1 LT",
+      "image": "https://cdn.marketfiyati.org.tr/migros/11019978.jpg",
+      "prices": [
+        {
+          "market": "Migros",
+          "price": 69.0,
+          "regular_price": 69.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Light Süt 1 Lt",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "69,00 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 71.95,
+          "regular_price": 71.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Light Süt 1 Lt",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "71,95 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "Migros",
+      "cheapest_price": 69.0,
+      "cheapest_brand": "İçim",
+      "max_savings": 2.95,
+      "savings_percent": 4.1,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 69.0
+    },
+    {
+      "id": "10BX",
       "name": "İçim Tereyağı 1 Kg",
       "category": "Süt Ürünleri ve Kahvaltılık",
       "size": "1 KG",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30097370.png",
+      "image": "https://cdn.marketfiyati.org.tr/sokimages/12010995.png",
       "prices": [
         {
           "market": "Migros",
@@ -2279,8 +2736,8 @@
           "full_name": "İçim Tereyağı 1 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "947,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2292,8 +2749,8 @@
           "full_name": "İçim Tereyağı 1 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "949,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2322,8 +2779,8 @@
           "full_name": "Filiz Boncuk Makarna 500 Gr",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "59,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
@@ -2335,8 +2792,8 @@
           "full_name": "Filiz Boncuk Makarna 500 Gr",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "81,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -2348,8 +2805,8 @@
           "full_name": "Filiz Boncuk Makarna 500 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "83,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2361,8 +2818,8 @@
           "full_name": "Filiz Boncuk Makarna 500 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "83,90 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -2373,6 +2830,62 @@
       "has_discount": true,
       "best_deal_market": "BİM",
       "best_deal_price": 29.75
+    },
+    {
+      "id": "1S7V",
+      "name": "Filiz Kalem Makarna 500 Gr",
+      "category": "Temel Gıda",
+      "size": "500 GR",
+      "image": "https://cdn.marketfiyati.org.tr/tarim_kredi/130507.jpg",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 40.5,
+          "regular_price": 40.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Filiz",
+          "full_name": "Filiz Kalem Makarna 500 Gr",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "81,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 41.95,
+          "regular_price": 41.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Filiz",
+          "full_name": "Filiz Kalem Makarna 500 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "83,90 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 41.95,
+          "regular_price": 41.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Filiz",
+          "full_name": "Filiz Kalem Makarna 500 Gr",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "83,90 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 40.5,
+      "cheapest_brand": "Filiz",
+      "max_savings": 1.45,
+      "savings_percent": 3.5,
+      "has_discount": false,
+      "best_deal_market": "A101",
+      "best_deal_price": 40.5
     },
     {
       "id": "20JO",
@@ -2391,8 +2904,8 @@
           "full_name": "Filiz Yumurtalı Bukle Makarna 350 Gr",
           "store": "Mjet Üsküdar Paşakapısı",
           "unit_price": "168,43 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2404,8 +2917,8 @@
           "full_name": "Filiz Yumurtalı Bukle Makarna 350 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "171,29 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2418,47 +2931,47 @@
       "best_deal_price": 58.95
     },
     {
-      "id": "0WCD",
-      "name": "Duru Pilavlık Bulgur 2 Kg",
-      "category": "Temel Gıda",
-      "size": "2 KG",
+      "id": "1ZW9",
+      "name": "Sek Tereyağı 200 Gr",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "200 GR",
       "image": "",
       "prices": [
         {
           "market": "Migros",
-          "price": 149.0,
-          "regular_price": 149.0,
+          "price": 193.95,
+          "regular_price": 193.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Duru",
-          "full_name": "Duru Pilavlık Bulgur 2 Kg",
+          "brand": "Sek",
+          "full_name": "Sek Tereyağı 200 Gr",
           "store": "Çiçekçi M Migros",
-          "unit_price": "74,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "969,75 ₺/Kg",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 110.0,
-          "regular_price": 149.95,
-          "discount": true,
-          "discount_ratio": 0.2664,
-          "brand": "Duru",
-          "full_name": "Duru Pilavlık Bulgur 2 Kg",
-          "store": "Istanbul Kadıköy Hasırcıbaşı",
-          "unit_price": "55,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "price": 194.95,
+          "regular_price": 194.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Sek",
+          "full_name": "Sek Tereyağı 200 Gr",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "974,75 ₺/Kg",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
-      "cheapest_price": 149.0,
-      "cheapest_brand": "Duru",
-      "max_savings": 0.95,
-      "savings_percent": 0.6,
-      "has_discount": true,
-      "best_deal_market": "CarrefourSA",
-      "best_deal_price": 110.0
+      "cheapest_price": 193.95,
+      "cheapest_brand": "Sek",
+      "max_savings": 1.0,
+      "savings_percent": 0.5,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 193.95
     },
     {
       "id": "0YUC",
@@ -2477,8 +2990,8 @@
           "full_name": "Pınar Süt 1 Lt",
           "store": "Kostak Ümraniye",
           "unit_price": "85,00 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Hakmar",
@@ -2490,8 +3003,21 @@
           "full_name": "Pınar Süt 1 Lt",
           "store": "Selamlıüsküdar",
           "unit_price": "85,00 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 85.95,
+          "regular_price": 85.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Pınar",
+          "full_name": "Pınar Süt 1 Lt",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "85,95 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2503,8 +3029,8 @@
           "full_name": "Pınar Süt 1 Lt",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "85,95 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -2515,6 +3041,290 @@
       "has_discount": false,
       "best_deal_market": "A101",
       "best_deal_price": 85.0
+    },
+    {
+      "id": "0BH4",
+      "name": "Vivo Yoğurt Mayası 4x1 Gr",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "4 GR",
+      "image": "https://cdn.marketfiyati.org.tr/carrefour/30510798.jpg",
+      "prices": [
+        {
+          "market": "Migros",
+          "price": 89.0,
+          "regular_price": 89.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Vivo",
+          "full_name": "Vivo Yoğurt Mayası 4x1 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "22.250,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 89.95,
+          "regular_price": 89.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Vivo",
+          "full_name": "Vivo Yoğurt Mayası 4x1 Gr",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "22.487,50 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "Migros",
+      "cheapest_price": 89.0,
+      "cheapest_brand": "Vivo",
+      "max_savings": 0.95,
+      "savings_percent": 1.1,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 89.0
+    },
+    {
+      "id": "1LPE",
+      "name": "İçim Organik Süt 1 Lt",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "1 LT",
+      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30220386.png",
+      "prices": [
+        {
+          "market": "ŞOK",
+          "price": 99.0,
+          "regular_price": 99.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Organik Süt 1 Lt",
+          "store": "Paşakapısı",
+          "unit_price": "99,00 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 99.95,
+          "regular_price": 99.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Organik Süt 1 Lt",
+          "store": "Moda M Migros",
+          "unit_price": "99,95 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 99.95,
+          "regular_price": 99.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Organik Süt 1 Lt",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "99,95 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "ŞOK",
+      "cheapest_price": 99.0,
+      "cheapest_brand": "İçim",
+      "max_savings": 0.95,
+      "savings_percent": 1.0,
+      "has_discount": false,
+      "best_deal_market": "ŞOK",
+      "best_deal_price": 99.0
+    },
+    {
+      "id": "1LUK",
+      "name": "İçim Organik Yoğurt 750 Gr",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "750 GR",
+      "image": "https://cdn.marketfiyati.org.tr/carrefour/30269369.jpg",
+      "prices": [
+        {
+          "market": "ŞOK",
+          "price": 109.0,
+          "regular_price": 109.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Organik Yoğurt 750 Gr",
+          "store": "Şok Minifevziçakmak",
+          "unit_price": "145,33 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 109.95,
+          "regular_price": 109.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Organik Yoğurt 750 Gr",
+          "store": "Kadıköy Çarşı M Migros",
+          "unit_price": "146,60 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 109.95,
+          "regular_price": 109.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "İçim",
+          "full_name": "İçim Organik Yoğurt 750 Gr",
+          "store": "Istanbul Acıbadem Hıper",
+          "unit_price": "146,60 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "ŞOK",
+      "cheapest_price": 109.0,
+      "cheapest_brand": "İçim",
+      "max_savings": 0.95,
+      "savings_percent": 0.9,
+      "has_discount": false,
+      "best_deal_market": "ŞOK",
+      "best_deal_price": 109.0
+    },
+    {
+      "id": "1PWH",
+      "name": "Torku Uht Süt 1 Lt",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "1 LT",
+      "image": "https://cdn.marketfiyati.org.tr/migros/11019904.jpg",
+      "prices": [
+        {
+          "market": "CarrefourSA",
+          "price": 82.95,
+          "regular_price": 82.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Torku",
+          "full_name": "Torku Uht Süt 1 Lt",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "82,95 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 83.5,
+          "regular_price": 83.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Torku",
+          "full_name": "Torku Uht Süt 1 Lt",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "83,50 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "CarrefourSA",
+      "cheapest_price": 82.95,
+      "cheapest_brand": "Torku",
+      "max_savings": 0.55,
+      "savings_percent": 0.7,
+      "has_discount": false,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 82.95
+    },
+    {
+      "id": "006Z",
+      "name": "ABC Renkliler Sıvı Çamaşır Deterjanı 3 Lt",
+      "category": "Temizlik Ürünleri",
+      "size": "3 LT",
+      "image": "https://cdn.marketfiyati.org.tr/migros/30530026.jpg",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 259.5,
+          "regular_price": 259.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "ABC",
+          "full_name": "ABC Renkliler Sıvı Çamaşır Deterjanı 3 Lt",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "86,50 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 259.95,
+          "regular_price": 259.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "ABC",
+          "full_name": "ABC Renkliler Sıvı Çamaşır Deterjanı 3 Lt",
+          "store": "Kadıköy Çarşı M Migros",
+          "unit_price": "86,65 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 259.5,
+      "cheapest_brand": "ABC",
+      "max_savings": 0.45,
+      "savings_percent": 0.2,
+      "has_discount": false,
+      "best_deal_market": "A101",
+      "best_deal_price": 259.5
+    },
+    {
+      "id": "21HD",
+      "name": "Balküpü Toz Şeker 5 Kg",
+      "category": "Temel Gıda",
+      "size": "5 KG",
+      "image": "https://cdn.marketfiyati.org.tr/a101/14001959.jpg",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 279.5,
+          "regular_price": 279.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Balküpü",
+          "full_name": "Balküpü Toz Şeker 5 Kg",
+          "store": "Çiçekçi Üsküdar Istanbul",
+          "unit_price": "55,90 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 254.95,
+          "regular_price": 279.95,
+          "discount": true,
+          "discount_ratio": 0.0893,
+          "brand": "Balküpü",
+          "full_name": "Balküpü Toz Şeker 5 Kg",
+          "store": "Istanbul Kadıköy Moda Cad",
+          "unit_price": "50,99 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 279.5,
+      "cheapest_brand": "Balküpü",
+      "max_savings": 0.45,
+      "savings_percent": 0.2,
+      "has_discount": true,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 254.95
     },
     {
       "id": "1W7E",
@@ -2533,8 +3343,8 @@
           "full_name": "Danone Hüpper Çilek Aromalı Yoğurt 67 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "634,33 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -2546,8 +3356,8 @@
           "full_name": "Danone Hüpper Çilek Aromalı Yoğurt 67 Gr",
           "store": "Şok Minifevziçakmak",
           "unit_price": "634,33 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2559,8 +3369,8 @@
           "full_name": "Danone Hüpper Çilek Aromalı Yoğurt 67 Gr",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "641,04 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2589,8 +3399,8 @@
           "full_name": "Komili Ayçiçek Yağı 2 Lt",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "174,75 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -2602,8 +3412,8 @@
           "full_name": "Komili Ayçiçek Yağı 2 Lt",
           "store": "Çiçekçi M Migros",
           "unit_price": "174,98 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -2632,8 +3442,8 @@
           "full_name": "Güres Bıldırcın Yumurta 12 Adet",
           "store": "Şok Minifevziçakmak",
           "unit_price": "3,74 ₺/Adet",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "A101",
@@ -2645,8 +3455,8 @@
           "full_name": "Güres Bıldırcın Yumurta 12 Adet",
           "store": "Çiçekçi Üsküdar Istanbul",
           "unit_price": "3,75 ₺/Adet",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "ŞOK",
@@ -2659,90 +3469,90 @@
       "best_deal_price": 44.9
     },
     {
-      "id": "1QLD",
-      "name": "Hisar Türk Kahvesi 100 Gr",
-      "category": "İçecek",
-      "size": "100 GR",
-      "image": "https://cdn.marketfiyati.org.tr/migros/3211954.jpg",
+      "id": "1JKO",
+      "name": "Blendax Yasemin Özlü Şampuan 500 Ml",
+      "category": "Kişisel Bakım",
+      "size": "500 ML",
+      "image": "https://cdn.marketfiyati.org.tr/migros/34255823.jpg",
       "prices": [
         {
-          "market": "CarrefourSA",
-          "price": 65.0,
-          "regular_price": 96.95,
-          "discount": true,
-          "discount_ratio": 0.3296,
-          "brand": "Hisar",
-          "full_name": "Hisar Türk Kahvesi 100 Gr",
-          "store": "Istanbul Moda Caddesı Mını",
-          "unit_price": "650,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
           "market": "Migros",
-          "price": 97.0,
-          "regular_price": 97.0,
+          "price": 174.95,
+          "regular_price": 174.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Hisar",
-          "full_name": "Hisar Türk Kahvesi 100 Gr",
-          "store": "Moda M Migros",
-          "unit_price": "970,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Blendax",
+          "full_name": "Blendax Yasemin Özlü Şampuan 500 Ml",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "349,90 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "ŞOK",
+          "price": 175.0,
+          "regular_price": 175.0,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Blendax",
+          "full_name": "Blendax Yasemin Özlü Şampuan 500 Ml",
+          "store": "Şok Minifevziçakmak",
+          "unit_price": "350,00 ₺/Lt",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "CarrefourSA",
-      "cheapest_price": 96.95,
-      "cheapest_brand": "Hisar",
+      "cheapest_market": "Migros",
+      "cheapest_price": 174.95,
+      "cheapest_brand": "Blendax",
       "max_savings": 0.05,
-      "savings_percent": 0.1,
-      "has_discount": true,
-      "best_deal_market": "CarrefourSA",
-      "best_deal_price": 65.0
+      "savings_percent": 0.0,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 174.95
     },
     {
-      "id": "1Z42",
-      "name": "Président Tuzlu Tereyağı 200 Gr",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "200 GR",
-      "image": "https://cdn.marketfiyati.org.tr/carrefour/30491353.jpg",
+      "id": "0DNJ",
+      "name": "Moliendo Kolajenli Türk Kahvesi 100 Gr",
+      "category": "İçecek",
+      "size": "100 GR",
+      "image": "",
       "prices": [
         {
           "market": "CarrefourSA",
-          "price": 219.95,
-          "regular_price": 219.95,
+          "price": 144.95,
+          "regular_price": 144.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Président",
-          "full_name": "Président Tuzlu Tereyağı 200 Gr",
+          "brand": "Moliendo",
+          "full_name": "Moliendo Kolajenli Türk Kahvesi 100 Gr",
           "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "1.099,75 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "1.449,50 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
-          "price": 220.0,
-          "regular_price": 220.0,
+          "price": 145.0,
+          "regular_price": 145.0,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Président",
-          "full_name": "Président Tuzlu Tereyağı 200 Gr",
-          "store": "Çiçekçi M Migros",
-          "unit_price": "1.100,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Moliendo",
+          "full_name": "Moliendo Kolajenli Türk Kahvesi 100 Gr",
+          "store": "Moda M Migros",
+          "unit_price": "1.450,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
-      "cheapest_price": 219.95,
-      "cheapest_brand": "Président",
+      "cheapest_price": 144.95,
+      "cheapest_brand": "Moliendo",
       "max_savings": 0.05,
       "savings_percent": 0.0,
       "has_discount": false,
       "best_deal_market": "CarrefourSA",
-      "best_deal_price": 219.95
+      "best_deal_price": 144.95
     },
     {
       "id": "1Z3F",
@@ -2761,8 +3571,8 @@
           "full_name": "İçim Laktozsuz Yoğurt 750 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "119,87 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2774,8 +3584,8 @@
           "full_name": "İçim Laktozsuz Yoğurt 750 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "119,93 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2786,49 +3596,6 @@
       "has_discount": false,
       "best_deal_market": "Migros",
       "best_deal_price": 89.9
-    },
-    {
-      "id": "1Y7J",
-      "name": "Blendax Isırgan Otlu Şampuan 500 Ml",
-      "category": "Kişisel Bakım",
-      "size": "500 ML",
-      "image": "https://cdn.marketfiyati.org.tr/migros/34255822.jpg",
-      "prices": [
-        {
-          "market": "A101",
-          "price": 175.0,
-          "regular_price": 175.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Blendax",
-          "full_name": "Blendax Isırgan Otlu Şampuan 500 Ml",
-          "store": "Çiçekçi Üsküdar Istanbul",
-          "unit_price": "350,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "ŞOK",
-          "price": 175.0,
-          "regular_price": 175.0,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Blendax",
-          "full_name": "Blendax Isırgan Otlu Şampuan 500 Ml",
-          "store": "Şok Minitamer Yeni",
-          "unit_price": "350,00 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "A101",
-      "cheapest_price": 175.0,
-      "cheapest_brand": "Blendax",
-      "max_savings": 0.0,
-      "savings_percent": 0.0,
-      "has_discount": false,
-      "best_deal_market": "A101",
-      "best_deal_price": 175.0
     },
     {
       "id": "1NAZ",
@@ -2847,8 +3614,8 @@
           "full_name": "Blendax Şampuan 500 Ml",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "350,00 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:54",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Hakmar",
@@ -2860,8 +3627,8 @@
           "full_name": "Blendax Şampuan 500 Ml",
           "store": "Ahmediye Üsküdar",
           "unit_price": "350,00 ₺/Lt",
-          "source_time": "07.12.2026 09:41",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:54",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "BİM",
@@ -2890,8 +3657,8 @@
           "full_name": "Danone Activia Probiyotik Laktozsuz Sade Yoğurt 400 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "314,88 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -2903,8 +3670,8 @@
           "full_name": "Danone Activia Probiyotik Laktozsuz Sade Yoğurt 400 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "314,88 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -2915,6 +3682,62 @@
       "has_discount": false,
       "best_deal_market": "Migros",
       "best_deal_price": 125.95
+    },
+    {
+      "id": "0TJ3",
+      "name": "Dany Meyveli Kıtırlı Yoğurt 90 Gr",
+      "category": "Süt Ürünleri ve Kahvaltılık",
+      "size": "90 GR",
+      "image": "https://cdn.marketfiyati.org.tr/a101images/12002891.png",
+      "prices": [
+        {
+          "market": "A101",
+          "price": 32.5,
+          "regular_price": 32.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Danone",
+          "full_name": "Dany Meyveli Kıtırlı Yoğurt 90 Gr",
+          "store": "Kostak Ümraniye",
+          "unit_price": "361,11 ₺/Kg",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "BİM",
+          "price": 32.5,
+          "regular_price": 32.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Danone",
+          "full_name": "Dany Meyveli Kıtırlı Yoğurt 90 Gr",
+          "store": "Çiçekçi Üsküdar",
+          "unit_price": "361,11 ₺/Kg",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Hakmar",
+          "price": 32.5,
+          "regular_price": 32.5,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Danone",
+          "full_name": "Dany Meyveli Kıtırlı Yoğurt 90 Gr",
+          "store": "Ahmediye Üsküdar",
+          "unit_price": "361,11 ₺/Kg",
+          "source_time": "08.12.2026 10:55",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "A101",
+      "cheapest_price": 32.5,
+      "cheapest_brand": "Danone",
+      "max_savings": 0.0,
+      "savings_percent": 0.0,
+      "has_discount": false,
+      "best_deal_market": "A101",
+      "best_deal_price": 32.5
     },
     {
       "id": "1X4Y",
@@ -2933,8 +3756,8 @@
           "full_name": "Duru Başbaşı Bulgur 1 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "49,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -2946,8 +3769,8 @@
           "full_name": "Duru Başbaşı Bulgur 1 Kg",
           "store": "Kadıköy Çarşı M Migros",
           "unit_price": "75,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
@@ -2960,47 +3783,90 @@
       "best_deal_price": 49.95
     },
     {
-      "id": "1PDS",
-      "name": "Familia Plus Natural Tuvalet Kağıdı 16 Adet",
+      "id": "117K",
+      "name": "Duru Osmancık Pirinç 1 Kg",
+      "category": "Temel Gıda",
+      "size": "1 KG",
+      "image": "https://cdn.marketfiyati.org.tr/a101images/14002337.png",
+      "prices": [
+        {
+          "market": "CarrefourSA",
+          "price": 110.0,
+          "regular_price": 142.95,
+          "discount": true,
+          "discount_ratio": 0.2305,
+          "brand": "Duru",
+          "full_name": "Duru Osmancık Pirinç 1 Kg",
+          "store": "Istanbul Kadıköy Hasırcıbaşı",
+          "unit_price": "110,00 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 142.95,
+          "regular_price": 142.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Duru",
+          "full_name": "Duru Osmancık Pirinç 1 Kg",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "142,95 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "CarrefourSA",
+      "cheapest_price": 142.95,
+      "cheapest_brand": "Duru",
+      "max_savings": 0.0,
+      "savings_percent": 0.0,
+      "has_discount": true,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 110.0
+    },
+    {
+      "id": "04WS",
+      "name": "Fairy Limon Sıvı Bulaşık Deterjanı 1.35 Lt",
       "category": "Temizlik Ürünleri",
-      "size": "",
-      "image": "https://cdn.marketfiyati.org.tr/migros/31010062.jpg",
+      "size": "1.35 LT",
+      "image": "",
       "prices": [
         {
           "market": "Migros",
-          "price": 279.95,
-          "regular_price": 279.95,
+          "price": 299.95,
+          "regular_price": 299.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Familia",
-          "full_name": "Familia Plus Natural Tuvalet Kağıdı 16 Adet",
+          "brand": "Fairy",
+          "full_name": "Fairy Limon Sıvı Bulaşık Deterjanı 1.35 Lt",
           "store": "Çiçekçi M Migros",
-          "unit_price": "17,50 ₺/Adet",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "222,19 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 279.95,
-          "regular_price": 279.95,
+          "price": 299.95,
+          "regular_price": 299.95,
           "discount": false,
           "discount_ratio": 0,
-          "brand": "Familia",
-          "full_name": "Familia Plus Natural Tuvalet Kağıdı 16 Adet",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "17,50 ₺/Adet",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "brand": "Fairy",
+          "full_name": "Fairy Limon Sıvı Bulaşık Deterjanı 1.35 Lt",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "222,19 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
-      "cheapest_price": 279.95,
-      "cheapest_brand": "Familia",
+      "cheapest_price": 299.95,
+      "cheapest_brand": "Fairy",
       "max_savings": 0.0,
       "savings_percent": 0.0,
       "has_discount": false,
       "best_deal_market": "Migros",
-      "best_deal_price": 279.95
+      "best_deal_price": 299.95
     },
     {
       "id": "1TBA",
@@ -3019,8 +3885,8 @@
           "full_name": "Filiz Fırın Makarna 500 Gr",
           "store": "Üsküdar Nuhkuyusu Cad",
           "unit_price": "60,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -3032,8 +3898,8 @@
           "full_name": "Filiz Fırın Makarna 500 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "83,90 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
@@ -3062,8 +3928,8 @@
           "full_name": "Hasata Mardin Kırmızı Mercimek 1 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "119,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -3075,8 +3941,8 @@
           "full_name": "Hasata Mardin Kırmızı Mercimek 1 Kg",
           "store": "Istanbul Kadıköy Hasırcıbaşı",
           "unit_price": "130,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -3105,8 +3971,8 @@
           "full_name": "Parodontax Tam Koruma Beyazlatıcı Diş Macunu 75 Ml",
           "store": "Istanbul Karaköy Mını",
           "unit_price": "3.666,67 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -3118,8 +3984,8 @@
           "full_name": "Parodontax Tam Koruma Beyazlatıcı Diş Macunu 75 Ml",
           "store": "Moda M Migros",
           "unit_price": "3.899,47 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
@@ -3130,6 +3996,49 @@
       "has_discount": true,
       "best_deal_market": "CarrefourSA",
       "best_deal_price": 275.0
+    },
+    {
+      "id": "0VT3",
+      "name": "Parodontax Tam Koruma Ferahlık Diş Macunu 75 Ml",
+      "category": "Kişisel Bakım",
+      "size": "75 ML",
+      "image": "https://cdn.marketfiyati.org.tr/carrefour/30222548.jpg",
+      "prices": [
+        {
+          "market": "CarrefourSA",
+          "price": 225.0,
+          "regular_price": 374.95,
+          "discount": true,
+          "discount_ratio": 0.3999,
+          "brand": "Parodontax",
+          "full_name": "Parodontax Tam Koruma Ferahlık Diş Macunu 75 Ml",
+          "store": "Istanbul Karaköy Mını",
+          "unit_price": "3.000,00 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 281.21,
+          "regular_price": 374.95,
+          "discount": true,
+          "discount_ratio": 0.25,
+          "brand": "Parodontax",
+          "full_name": "Parodontax Tam Koruma Ferahlık Diş Macunu 75 Ml",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "3.749,47 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "CarrefourSA",
+      "cheapest_price": 374.95,
+      "cheapest_brand": "Parodontax",
+      "max_savings": 0.0,
+      "savings_percent": 0.0,
+      "has_discount": true,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 225.0
     },
     {
       "id": "1TFP",
@@ -3148,8 +4057,8 @@
           "full_name": "Pınar Tereyağı 125 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "1.119,60 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -3161,8 +4070,8 @@
           "full_name": "Pınar Tereyağı 125 Gr",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "1.119,60 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -3175,92 +4084,6 @@
       "best_deal_price": 139.95
     },
     {
-      "id": "20VP",
-      "name": "Raya Organik Yumurta M Boy 53-62 Gr 8 Adet",
-      "category": "Süt Ürünleri ve Kahvaltılık",
-      "size": "",
-      "image": "https://cdn.marketfiyati.org.tr/migros/20000310.jpg",
-      "prices": [
-        {
-          "market": "Migros",
-          "price": 139.95,
-          "regular_price": 139.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Raya",
-          "full_name": "Raya Organik Yumurta M Boy 53-62 Gr 8 Adet",
-          "store": "Çiçekçi M Migros",
-          "unit_price": "17,49 ₺/Adet",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 139.95,
-          "regular_price": 139.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Raya",
-          "full_name": "Raya Organik Yumurta M Boy 53-62 Gr 8 Adet",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "17,49 ₺/Adet",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Migros",
-      "cheapest_price": 139.95,
-      "cheapest_brand": "Raya",
-      "max_savings": 0.0,
-      "savings_percent": 0.0,
-      "has_discount": false,
-      "best_deal_market": "Migros",
-      "best_deal_price": 139.95
-    },
-    {
-      "id": "1R0T",
-      "name": "Reis Basmati Pirinç 1 Kg",
-      "category": "Temel Gıda",
-      "size": "1 KG",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30033847.png",
-      "prices": [
-        {
-          "market": "CarrefourSA",
-          "price": 180.0,
-          "regular_price": 344.95,
-          "discount": true,
-          "discount_ratio": 0.4782,
-          "brand": "Reis",
-          "full_name": "Reis Basmati Pirinç 1 Kg",
-          "store": "Üsküdar Nuhkuyusu Cad",
-          "unit_price": "180,00 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "Migros",
-          "price": 344.95,
-          "regular_price": 344.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Reis",
-          "full_name": "Reis Basmati Pirinç 1 Kg",
-          "store": "Çiçekçi M Migros",
-          "unit_price": "344,95 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "CarrefourSA",
-      "cheapest_price": 344.95,
-      "cheapest_brand": "Reis",
-      "max_savings": 0.0,
-      "savings_percent": 0.0,
-      "has_discount": true,
-      "best_deal_market": "CarrefourSA",
-      "best_deal_price": 180.0
-    },
-    {
       "id": "1OOR",
       "name": "Reis Köftelik Bulgur 1 Kg",
       "category": "Temel Gıda",
@@ -3268,6 +4091,19 @@
       "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30081246.png",
       "prices": [
         {
+          "market": "CarrefourSA",
+          "price": 60.0,
+          "regular_price": 94.95,
+          "discount": true,
+          "discount_ratio": 0.3681,
+          "brand": "Reis",
+          "full_name": "Reis Köftelik Bulgur 1 Kg",
+          "store": "Üsküdar Nuhkuyusu Cad",
+          "unit_price": "60,00 ₺/Kg",
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
           "market": "Migros",
           "price": 94.95,
           "regular_price": 94.95,
@@ -3277,74 +4113,18 @@
           "full_name": "Reis Köftelik Bulgur 1 Kg",
           "store": "Kadıköy Çarşı M Migros",
           "unit_price": "94,95 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 94.95,
-          "regular_price": 94.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Reis",
-          "full_name": "Reis Köftelik Bulgur 1 Kg",
-          "store": "Istanbul Acıbadem Hıper",
-          "unit_price": "94,95 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
-      "cheapest_market": "Migros",
+      "cheapest_market": "CarrefourSA",
       "cheapest_price": 94.95,
       "cheapest_brand": "Reis",
       "max_savings": 0.0,
       "savings_percent": 0.0,
-      "has_discount": false,
-      "best_deal_market": "Migros",
-      "best_deal_price": 94.95
-    },
-    {
-      "id": "1T24",
-      "name": "Reis Kırmızı Mercimek 1 Kg",
-      "category": "Temel Gıda",
-      "size": "1 KG",
-      "image": "https://cdn.marketfiyati.org.tr/carrefourimages/30097623.png",
-      "prices": [
-        {
-          "market": "Migros",
-          "price": 209.95,
-          "regular_price": 209.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Reis",
-          "full_name": "Reis Kırmızı Mercimek 1 Kg",
-          "store": "Kadıköy Çarşı M Migros",
-          "unit_price": "209,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        },
-        {
-          "market": "CarrefourSA",
-          "price": 209.95,
-          "regular_price": 209.95,
-          "discount": false,
-          "discount_ratio": 0,
-          "brand": "Reis",
-          "full_name": "Reis Kırmızı Mercimek 1 Kg",
-          "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "209,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
-        }
-      ],
-      "cheapest_market": "Migros",
-      "cheapest_price": 209.95,
-      "cheapest_brand": "Reis",
-      "max_savings": 0.0,
-      "savings_percent": 0.0,
-      "has_discount": false,
-      "best_deal_market": "Migros",
-      "best_deal_price": 209.95
+      "has_discount": true,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 60.0
     },
     {
       "id": "15TJ",
@@ -3363,8 +4143,8 @@
           "full_name": "Reis Osmancık Pirinç 1 Kg",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "125,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -3376,8 +4156,8 @@
           "full_name": "Reis Osmancık Pirinç 1 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "179,95 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
@@ -3406,8 +4186,8 @@
           "full_name": "Sek Süt 1 Lt",
           "store": "Çiçekçi M Migros",
           "unit_price": "76,95 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -3419,8 +4199,8 @@
           "full_name": "Sek Süt 1 Lt",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "76,95 ₺/Lt",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -3431,6 +4211,49 @@
       "has_discount": false,
       "best_deal_market": "Migros",
       "best_deal_price": 76.95
+    },
+    {
+      "id": "00V6",
+      "name": "Solo Ultra Organik Bambu Özlü Tuvalet Kağıdı 16 Adet",
+      "category": "Temizlik Ürünleri",
+      "size": "",
+      "image": "https://cdn.marketfiyati.org.tr/migros/31015372.jpg",
+      "prices": [
+        {
+          "market": "Migros",
+          "price": 299.95,
+          "regular_price": 299.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Solo",
+          "full_name": "Solo Ultra Organik Bambu Özlü Tuvalet Kağıdı 16 Adet",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "18,75 ₺/Adet",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 299.95,
+          "regular_price": 299.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Solo",
+          "full_name": "Solo Ultra Organik Bambu Özlü Tuvalet Kağıdı 16 Adet",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "18,75 ₺/Adet",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "Migros",
+      "cheapest_price": 299.95,
+      "cheapest_brand": "Solo",
+      "max_savings": 0.0,
+      "savings_percent": 0.0,
+      "has_discount": false,
+      "best_deal_market": "Migros",
+      "best_deal_price": 299.95
     },
     {
       "id": "0QZ6",
@@ -3449,8 +4272,8 @@
           "full_name": "Söke Un 5 Kg",
           "store": "Çiçekçi M Migros",
           "unit_price": "53,99 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -3462,8 +4285,8 @@
           "full_name": "Söke Un 5 Kg",
           "store": "Istanbul Üsküdar Salacak Mını",
           "unit_price": "53,99 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -3492,8 +4315,8 @@
           "full_name": "Sütaş Kaşar Peyniri 500 Gr",
           "store": "Şahap Gürler Kadıköy Istanbul",
           "unit_price": "650,00 ₺/Kg",
-          "source_time": "07.12.2026 09:40",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:52",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "ŞOK",
@@ -3505,8 +4328,8 @@
           "full_name": "Sütaş Kaşar Peyniri 500 Gr",
           "store": "Şok Minitamer Yeni",
           "unit_price": "650,00 ₺/Kg",
-          "source_time": "07.12.2026 09:40",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:52",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -3535,8 +4358,8 @@
           "full_name": "Tat Cam Domates Salçası 360 Gr",
           "store": "Çiçekçi M Migros",
           "unit_price": "194,31 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -3548,8 +4371,8 @@
           "full_name": "Tat Cam Domates Salçası 360 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "194,31 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -3560,6 +4383,49 @@
       "has_discount": false,
       "best_deal_market": "Migros",
       "best_deal_price": 69.95
+    },
+    {
+      "id": "239B",
+      "name": "Tat Domates Salçası Cam 710 Gr",
+      "category": "Temel Gıda",
+      "size": "710 GR",
+      "image": "https://cdn.marketfiyati.org.tr/a101images/18000363.png",
+      "prices": [
+        {
+          "market": "Migros",
+          "price": 79.95,
+          "regular_price": 119.95,
+          "discount": true,
+          "discount_ratio": 0.3335,
+          "brand": "Tat",
+          "full_name": "Tat Domates Salçası Cam 710 Gr",
+          "store": "Çiçekçi M Migros",
+          "unit_price": "112,61 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "CarrefourSA",
+          "price": 119.95,
+          "regular_price": 119.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tat",
+          "full_name": "Tat Domates Salçası Cam 710 Gr",
+          "store": "Istanbul Üsküdar Salacak Mını",
+          "unit_price": "168,94 ₺/Kg",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "Migros",
+      "cheapest_price": 119.95,
+      "cheapest_brand": "Tat",
+      "max_savings": 0.0,
+      "savings_percent": 0.0,
+      "has_discount": true,
+      "best_deal_market": "Migros",
+      "best_deal_price": 79.95
     },
     {
       "id": "1S3N",
@@ -3578,8 +4444,8 @@
           "full_name": "Tat Köy Domates Salçası 560 Gr",
           "store": "Kadıköy Çarşı M Migros",
           "unit_price": "267,77 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
@@ -3591,8 +4457,8 @@
           "full_name": "Tat Köy Domates Salçası 560 Gr",
           "store": "Istanbul Acıbadem Hıper",
           "unit_price": "267,77 ₺/Kg",
-          "source_time": "07.12.2026 09:42",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
@@ -3605,11 +4471,11 @@
       "best_deal_price": 149.95
     },
     {
-      "id": "2051",
+      "id": "02SN",
       "name": "Tchibo Türk Kahvesi 100 Gr",
       "category": "İçecek",
       "size": "100 GR",
-      "image": "",
+      "image": "https://cdn.marketfiyati.org.tr/hakmarimages/1030552.png",
       "prices": [
         {
           "market": "CarrefourSA",
@@ -3621,8 +4487,8 @@
           "full_name": "Tchibo Türk Kahvesi 100 Gr",
           "store": "Istanbul Kadıköy Moda Cad",
           "unit_price": "800,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "Migros",
@@ -3632,10 +4498,10 @@
           "discount_ratio": 0,
           "brand": "Tchibo",
           "full_name": "Tchibo Türk Kahvesi 100 Gr",
-          "store": "Çiçekçi M Migros",
+          "store": "Mjet Kadıköy Rasımpaşa Istanbu",
           "unit_price": "1.099,50 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "CarrefourSA",
@@ -3664,8 +4530,8 @@
           "full_name": "Torku Beyaz Peynir 500 Gr",
           "store": "Kadırga Fatih Istanbul",
           "unit_price": "410,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "BİM",
@@ -3677,8 +4543,8 @@
           "full_name": "Torku Beyaz Peynir 500 Gr",
           "store": "Çiçekçi Üsküdar",
           "unit_price": "410,00 ₺/Kg",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "source_time": "08.12.2026 10:58",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "A101",
@@ -3691,47 +4557,90 @@
       "best_deal_price": 205.0
     },
     {
-      "id": "0NA4",
-      "name": "Yudum Ayçiçek Yağı 1 Lt",
+      "id": "048U",
+      "name": "Tursil Limonlu Sıvı Bulaşık Deterjanı 750 Ml",
+      "category": "Temizlik Ürünleri",
+      "size": "750 ML",
+      "image": "",
+      "prices": [
+        {
+          "market": "CarrefourSA",
+          "price": 69.95,
+          "regular_price": 93.95,
+          "discount": true,
+          "discount_ratio": 0.2555,
+          "brand": "Tursil",
+          "full_name": "Tursil Limonlu Sıvı Bulaşık Deterjanı 750 Ml",
+          "store": "Istanbul Kadıköy Moda Bademalt",
+          "unit_price": "93,27 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        },
+        {
+          "market": "Migros",
+          "price": 93.95,
+          "regular_price": 93.95,
+          "discount": false,
+          "discount_ratio": 0,
+          "brand": "Tursil",
+          "full_name": "Tursil Limonlu Sıvı Bulaşık Deterjanı 750 Ml",
+          "store": "Mjet Üsküdar Paşakapısı",
+          "unit_price": "125,27 ₺/Lt",
+          "source_time": "08.12.2026 10:56",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
+        }
+      ],
+      "cheapest_market": "CarrefourSA",
+      "cheapest_price": 93.95,
+      "cheapest_brand": "Tursil",
+      "max_savings": 0.0,
+      "savings_percent": 0.0,
+      "has_discount": true,
+      "best_deal_market": "CarrefourSA",
+      "best_deal_price": 69.95
+    },
+    {
+      "id": "0110",
+      "name": "Yudum Ayçiçek Yağı Köşeli Pet 5 Lt",
       "category": "Temel Gıda",
-      "size": "1 LT",
-      "image": "https://cdn.marketfiyati.org.tr/a101images/19000820.png",
+      "size": "5 LT",
+      "image": "https://cdn.marketfiyati.org.tr/bim/1713684.jpg",
       "prices": [
         {
           "market": "Migros",
-          "price": 187.95,
-          "regular_price": 187.95,
-          "discount": false,
-          "discount_ratio": 0,
+          "price": 499.95,
+          "regular_price": 599.95,
+          "discount": true,
+          "discount_ratio": 0.1667,
           "brand": "Yudum",
-          "full_name": "Yudum Ayçiçek Yağı 1 Lt",
+          "full_name": "Yudum Ayçiçek Yağı Köşeli Pet 5 Lt",
           "store": "Çiçekçi M Migros",
-          "unit_price": "187,95 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "99,99 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         },
         {
           "market": "CarrefourSA",
-          "price": 187.95,
-          "regular_price": 187.95,
-          "discount": false,
-          "discount_ratio": 0,
+          "price": 499.95,
+          "regular_price": 599.95,
+          "discount": true,
+          "discount_ratio": 0.1667,
           "brand": "Yudum",
-          "full_name": "Yudum Ayçiçek Yağı 1 Lt",
+          "full_name": "Yudum Ayçiçek Yağı Köşeli Pet 5 Lt",
           "store": "Istanbul Üsküdar Salacak Mını",
-          "unit_price": "187,95 ₺/Lt",
-          "source_time": "07.12.2026 09:43",
-          "scraped_at": "2026-12-07T11:18:39+03:00"
+          "unit_price": "99,99 ₺/Lt",
+          "source_time": "08.12.2026 10:57",
+          "scraped_at": "2026-12-08T21:32:26+03:00"
         }
       ],
       "cheapest_market": "Migros",
-      "cheapest_price": 187.95,
+      "cheapest_price": 599.95,
       "cheapest_brand": "Yudum",
       "max_savings": 0.0,
       "savings_percent": 0.0,
-      "has_discount": false,
+      "has_discount": true,
       "best_deal_market": "Migros",
-      "best_deal_price": 187.95
+      "best_deal_price": 499.95
     }
   ]
 }
